@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T02:50:00",
+  "generated_at": "2026-11-30T09:12:01",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,7 +23,7 @@
       ],
       "fresh_count": 4,
       "carried_count": 13,
-      "failure_streak": 200
+      "failure_streak": 201
     },
     "SH": {
       "count": 18,
@@ -55,16 +55,16 @@
   "summary": {
     "total": 68,
     "gangseo": 5,
-    "new": 0,
+    "new": 2,
     "updated": 0,
-    "open_or_check": 25,
+    "open_or_check": 26,
     "by_housing_type": {
       "안심주택": 37,
       "행복주택": 7,
       "영구임대": 3,
-      "기타임대": 7,
+      "기타임대": 5,
+      "매입임대": 8,
       "장기전세": 3,
-      "매입임대": 6,
       "기숙사": 1,
       "통합공공임대": 2,
       "공공임대": 4,
@@ -72,7 +72,7 @@
       "국민임대": 1
     },
     "by_audience": {
-      "청년": 38,
+      "청년": 40,
       "고령자": 2,
       "신혼부부": 6,
       "신생아": 3
@@ -84,6 +84,62 @@
     }
   },
   "items": [
+    {
+      "id": "SOCOS:boardId:6889",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 회기역 하트리움 추가모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 동대문구",
+      "published_at": "2026-11-26",
+      "deadline": "2026-11-30",
+      "open_state": "마감임박",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "마감임박",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6889&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "28091ab878bbb6490a8f926e3e7634314dbcc6465e430851422aa404056ab360",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-11-30",
+      "application_start_at": "2026-11-30T09:00:00+09:00",
+      "deadline_at": "2026-11-30T17:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-11-30",
+          "end": "2026-11-30",
+          "start_at": "2026-11-30T09:00:00+09:00",
+          "end_at": "2026-11-30T17:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 11. 30. (월) 09:00 ~ 17:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6889&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 11. 30. (월) 09:00 ~ 17:00"
+      },
+      "source_id": "SOCO",
+      "naver_detail": null
+    },
     {
       "id": "SOCOS:boardId:6887",
       "agency": "서울시 청년안심주택",
@@ -509,7 +565,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313268",
         "kind": "official_notice_body",
         "excerpt": "접수 기간 : 2026.11.23.(월) ~ 12.04.(금) 18시까지",
-        "verified_at": "2026-11-30T02:49:50"
+        "verified_at": "2026-11-30T09:11:51"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -549,7 +605,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.11.24.(화) ~ 2026.12.07.(월)",
-        "verified_at": "2026-11-30T02:49:43"
+        "verified_at": "2026-11-30T09:11:45"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -591,7 +647,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313225",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.11.24.(화) ~ 12.07.(월) 18시까지",
-        "verified_at": "2026-11-30T02:49:45"
+        "verified_at": "2026-11-30T09:11:47"
       },
       "sh_schedule_version": 1,
       "naver_detail": {
@@ -638,65 +694,9 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313424",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.11.25.(수) ~ 2026.12.04.(금) 18시까지",
-        "verified_at": "2026-11-30T02:49:48"
+        "verified_at": "2026-11-30T09:11:49"
       },
       "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SOCOS:boardId:6889",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 회기역 하트리움 추가모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 동대문구",
-      "published_at": "2026-11-26",
-      "deadline": "2026-11-30",
-      "open_state": "접수예정",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수예정",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6889&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "28091ab878bbb6490a8f926e3e7634314dbcc6465e430851422aa404056ab360",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-11-30",
-      "application_start_at": "2026-11-30T09:00:00+09:00",
-      "deadline_at": "2026-11-30T17:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-11-30",
-          "end": "2026-11-30",
-          "start_at": "2026-11-30T09:00:00+09:00",
-          "end_at": "2026-11-30T17:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 11. 30. (월) 09:00 ~ 17:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6889&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 11. 30. (월) 09:00 ~ 17:00"
-      },
-      "source_id": "SOCO",
       "naver_detail": null
     },
     {
@@ -812,6 +812,85 @@
       "naver_detail": null
     },
     {
+      "id": "SH:seq:313947",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW [청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울",
+      "published_at": "2026-11-30",
+      "deadline": "",
+      "open_state": "확인필요",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "매입임대",
+        "협동조합"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313947",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "0ff31eb63d1203639170bc51032fb5a6b2aa0532ad2d7e3088f03ad17b92e10a",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "recruitment",
+      "application_start": "",
+      "schedule_type": "unknown",
+      "deadline_precision": "unknown",
+      "schedule_source": "unknown",
+      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:313943",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW [청년형] 특화형 매입임대주택(구로구) 입주자 모집 공고(운영기관 : 사단법인 길가온복지회)",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울",
+      "published_at": "2026-11-30",
+      "deadline": "",
+      "open_state": "확인필요",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "매입임대"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313943",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "261e3544189f7ad34c0060245c81665f79a17a5b31eb5fd498347ef13b24dd3c",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "recruitment",
+      "application_start": "",
+      "schedule_type": "unknown",
+      "deadline_precision": "unknown",
+      "schedule_source": "unknown",
+      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
       "id": "SH:seq:313928",
       "agency": "SH",
       "agency_group": "SH",
@@ -902,40 +981,6 @@
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
       "source": "SH 공식 주택임대 게시판",
       "content_signature": "6f25d6af08653f439a8f3fe54886db6d96fe36d9bfe5c0dee007bf8628a85bd6",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
-      "notice_kind": "recruitment",
-      "application_start": "",
-      "schedule_type": "unknown",
-      "deadline_precision": "unknown",
-      "schedule_source": "unknown",
-      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
-      "application_windows": [],
-      "schedule_evidence": {},
-      "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SH:seq:313647",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
-      "housing_types": [
-        "기타임대"
-      ],
-      "audiences": [],
-      "region": "서울",
-      "published_at": "2026-11-23",
-      "deadline": "",
-      "open_state": "확인필요",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313647",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "4ea1b680b4bdb87168483f3ff94d25d6e0f9cfe62c49c75f04fc7447a941ce85",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "recruitment",
@@ -3117,40 +3162,6 @@
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313552",
       "source": "SH 공식 주택임대 게시판",
       "content_signature": "0eca2415e726b83e13d139acc37b644b3c70c864c5a446fd9a609f40750b8795",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
-      "notice_kind": "result",
-      "application_start": "",
-      "schedule_type": "not_applicable",
-      "deadline_precision": "unknown",
-      "schedule_source": "not_applicable",
-      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
-      "application_windows": [],
-      "schedule_evidence": {},
-      "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SH:seq:313652",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "2026년 1~2인가구를 위한 도시형생활주택 잔여세대 모집공고(26. 8. 5.) 당첨자 발표 및 계약안내",
-      "housing_types": [
-        "기타임대"
-      ],
-      "audiences": [],
-      "region": "서울",
-      "published_at": "2026-11-20",
-      "deadline": "",
-      "open_state": "신청대상아님",
-      "event": "결과",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313652",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "52d87bdca93af04096b25a578e3b0e4b3f26611771acc0c6bb5a80220b280e9d",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
