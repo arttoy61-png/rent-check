@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T05:50:05",
+  "generated_at": "2026-12-05T11:57:06",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,7 +23,7 @@
       ],
       "fresh_count": 8,
       "carried_count": 14,
-      "failure_streak": 208
+      "failure_streak": 209
     },
     "SH": {
       "count": 18,
@@ -32,7 +32,7 @@
     "SEOUL": {
       "count": 51,
       "errors": [],
-      "excluded_noise": 20
+      "excluded_noise": 19
     },
     "SOCO": {
       "count": 45,
@@ -55,8 +55,8 @@
   "summary": {
     "total": 86,
     "gangseo": 5,
-    "new": 1,
-    "updated": 3,
+    "new": 0,
+    "updated": 0,
     "open_or_check": 35,
     "by_housing_type": {
       "안심주택": 50,
@@ -232,9 +232,65 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.11.24.(화) ~ 2026.12.07.(월)",
-        "verified_at": "2026-12-05T05:49:55"
+        "verified_at": "2026-12-05T11:56:52"
       },
       "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6923",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 신독산역 센트레빌 웨스트온 추가모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 금천구",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-10",
+      "open_state": "접수중",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "접수중",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "e2d0794b49c51ee7d793c6e2b62a0b7278c953153c25cc21f800a5a6b5620d3f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-05",
+      "application_start_at": "2026-12-05T09:00:00+09:00",
+      "deadline_at": "2026-12-10T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-05",
+          "end": "2026-12-10",
+          "start_at": "2026-12-05T09:00:00+09:00",
+          "end_at": "2026-12-10T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00"
+      },
+      "source_id": "SOCO",
       "naver_detail": null
     },
     {
@@ -271,7 +327,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-05T05:49:39"
+        "verified_at": "2026-12-05T11:56:32"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -511,62 +567,6 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 07. (월) 10:00 ~ 18:00"
-      },
-      "source_id": "SOCO",
-      "naver_detail": null
-    },
-    {
-      "id": "SOCOS:boardId:6923",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 신독산역 센트레빌 웨스트온 추가모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 금천구",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-10",
-      "open_state": "접수예정",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수예정",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "e2d0794b49c51ee7d793c6e2b62a0b7278c953153c25cc21f800a5a6b5620d3f",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-12-05",
-      "application_start_at": "2026-12-05T09:00:00+09:00",
-      "deadline_at": "2026-12-10T23:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-05",
-          "end": "2026-12-10",
-          "start_at": "2026-12-05T09:00:00+09:00",
-          "end_at": "2026-12-10T23:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -1060,8 +1060,8 @@
       "published_at": "2026-12-04",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1098,8 +1098,8 @@
       "published_at": "2026-12-04",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1418,7 +1418,7 @@
       "deadline": "",
       "open_state": "확인필요",
       "event": "수정",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [],
@@ -2859,8 +2859,8 @@
       "published_at": "2026-11-19",
       "deadline": "2026-12-04",
       "open_state": "마감",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [],
