@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "status": "success",
-  "attempted_at": "2026-12-05T15:32:52+00:00",
-  "last_success_at": "2026-12-05T15:32:52+00:00",
-  "snapshot_sha256": "f6555cd19a8e775f1d0b10af85bbe6a2271abcfc833e603b63ead5cf4d36691b",
-  "snapshot_changed": false,
+  "attempted_at": "2026-12-06T01:41:30+00:00",
+  "last_success_at": "2026-12-06T01:41:30+00:00",
+  "snapshot_sha256": "8c2644c951b7d001435694edf40721e1bd3bef9f19e6509f33b784a92bf4722e",
+  "snapshot_changed": true,
   "expected_partitions": 144,
   "succeeded_partitions": 144,
   "cache_policy": "recent_two_months_live; older_months_may_use_cache"

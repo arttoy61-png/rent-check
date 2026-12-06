@@ -1,8 +1,20 @@
 {
   "region": "화곡동",
-  "generated_at": "2026-12-06T00:32:53.230921",
-  "total_deals": 21137,
+  "generated_at": "2026-12-06T10:41:30.860790",
+  "total_deals": 21138,
   "deals": [
+    {
+      "building_name": "투웨니퍼스트 강서마곡",
+      "type": "오피스텔",
+      "area_m2": 19.93,
+      "pyung": 6.0,
+      "deposit": 5000,
+      "monthly_rent": 72,
+      "deal_period": "2026.12.01",
+      "floor": "5",
+      "build_year": "2021",
+      "is_jeonse": false
+    },
     {
       "building_name": "자하클래식",
       "type": "오피스텔",
@@ -253650,6 +253662,18 @@
   ],
   "by_pyung_range": {
     "10평 이하": [
+      {
+        "building_name": "투웨니퍼스트 강서마곡",
+        "type": "오피스텔",
+        "area_m2": 19.93,
+        "pyung": 6.0,
+        "deposit": 5000,
+        "monthly_rent": 72,
+        "deal_period": "2026.12.01",
+        "floor": "5",
+        "build_year": "2021",
+        "is_jeonse": false
+      },
       {
         "building_name": "자하클래식",
         "type": "오피스텔",
