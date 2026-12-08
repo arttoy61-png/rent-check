@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T13:24:56",
+  "generated_at": "2026-12-09T03:21:23",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,7 +23,7 @@
       ],
       "fresh_count": 9,
       "carried_count": 14,
-      "failure_streak": 217
+      "failure_streak": 218
     },
     "SH": {
       "count": 20,
@@ -35,11 +35,11 @@
       "excluded_noise": 15
     },
     "SOCO": {
-      "count": 45,
+      "count": 46,
       "errors": [],
       "pages": 6,
       "status": "정상",
-      "latest_published_at": "2026-12-03",
+      "latest_published_at": "2026-12-08",
       "lookback_start": "2026-11-01",
       "unknown_schedule_count": 0,
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
@@ -47,20 +47,20 @@
     "TOTAL": {
       "count": 80,
       "duplicates_removed": 3,
-      "excluded_non_housing": 4,
+      "excluded_non_housing": 3,
       "excluded_outside_seoul": 0,
-      "published_count": 87
+      "published_count": 88
     }
   },
   "summary": {
-    "total": 87,
-    "gangseo": 3,
-    "new": 11,
-    "updated": 3,
-    "open_or_check": 43,
+    "total": 88,
+    "gangseo": 4,
+    "new": 2,
+    "updated": 1,
+    "open_or_check": 41,
     "by_housing_type": {
       "안심주택": 50,
-      "기타임대": 2,
+      "기타임대": 3,
       "장기전세": 4,
       "매입임대": 10,
       "기숙사": 3,
@@ -70,14 +70,14 @@
       "신혼희망타운": 2
     },
     "by_audience": {
-      "청년": 50,
-      "신혼부부": 7,
+      "청년": 51,
+      "신혼부부": 6,
       "신생아": 4,
       "고령자": 2
     },
     "by_agency": {
       "SEOUL": 46,
-      "SH": 19,
+      "SH": 20,
       "LH": 22
     }
   },
@@ -134,62 +134,6 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00"
-      },
-      "source_id": "SOCO",
-      "naver_detail": null
-    },
-    {
-      "id": "SOCOS:boardId:6922",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 성북구",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-08",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "마감임박",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "a2d9c31b62f4da8965badc23ce2436960601b3549d65b2b200b6ee46ff94261f",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-12-07",
-      "application_start_at": "2026-12-07T00:00:00+09:00",
-      "deadline_at": "2026-12-08T23:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-07",
-          "end": "2026-12-08",
-          "start_at": "2026-12-07T00:00:00+09:00",
-          "end_at": "2026-12-08T23:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 07. (월) 00:00 ~ 12. 08. (화) 23:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 07. (월) 00:00 ~ 12. 08. (화) 23:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -363,62 +307,6 @@
       "naver_detail": null
     },
     {
-      "id": "SOCOS:boardId:6924",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 건대입구역 더포디엄830 추가모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 광진구",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-08",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "마감임박",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "fbd10b9d18f33a6b7675dfb2afb39e736f9768494e9994e1f9b8fbf2fbc8bf56",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-12-07",
-      "application_start_at": "2026-12-07T00:00:00+09:00",
-      "deadline_at": "2026-12-08T23:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-07",
-          "end": "2026-12-08",
-          "start_at": "2026-12-07T00:00:00+09:00",
-          "end_at": "2026-12-08T23:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00"
-      },
-      "source_id": "SOCO",
-      "naver_detail": null
-    },
-    {
       "id": "SOCOS:boardId:6886",
       "agency": "서울시 청년안심주택",
       "agency_group": "SEOUL",
@@ -487,8 +375,8 @@
       "published_at": "2026-12-07",
       "deadline": "2026-12-18",
       "open_state": "접수중",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": true,
       "keywords": [
@@ -510,9 +398,65 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314237",
         "kind": "official_notice_body",
         "excerpt": "신청기간: 2026. 12. 7 ~ 2026. 12. 18",
-        "verified_at": "2026-12-08T13:24:22"
+        "verified_at": "2026-12-09T03:20:56"
       },
       "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6930",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 교대역 도무스서초 최초모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 서초구",
+      "published_at": "2026-12-08",
+      "deadline": "2026-12-20",
+      "open_state": "접수예정",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "접수예정",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6930&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "d141ad4790ded3e6cf6a7ff65b1a61c254252db8d7d00f687a37619d511475a2",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-16",
+      "application_start_at": "2026-12-16T09:00:00+09:00",
+      "deadline_at": "2026-12-20T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-16",
+          "end": "2026-12-20",
+          "start_at": "2026-12-16T09:00:00+09:00",
+          "end_at": "2026-12-20T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 16. (수) 09:00 ~ 12. 20. (일) 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6930&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 16. (수) 09:00 ~ 12. 20. (일) 23:00"
+      },
+      "source_id": "SOCO",
       "naver_detail": null
     },
     {
@@ -549,7 +493,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-08T13:24:29"
+        "verified_at": "2026-12-09T03:21:02"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -570,7 +514,7 @@
       "deadline": "2026-12-16",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "공고중",
       "is_gangseo": false,
       "keywords": [
@@ -602,7 +546,7 @@
       "deadline": "2026-12-16",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "공고중",
       "is_gangseo": false,
       "keywords": [
@@ -634,7 +578,7 @@
       "deadline": "2026-12-16",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "공고중",
       "is_gangseo": false,
       "keywords": [
@@ -666,7 +610,7 @@
       "deadline": "2026-12-16",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "공고중",
       "is_gangseo": false,
       "keywords": [
@@ -751,7 +695,7 @@
       "deadline": "2026-12-15",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "공고중",
       "is_gangseo": false,
       "keywords": [
@@ -780,8 +724,8 @@
       "published_at": "2026-12-07",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1065,7 +1009,7 @@
       "deadline": "",
       "open_state": "확인필요",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1599,37 +1543,6 @@
       "naver_detail": null
     },
     {
-      "id": "SEOUL:019f1309b29965a0c5a2",
-      "agency": "서울주거포털",
-      "agency_group": "SEOUL",
-      "title": "보도서울시, 중장년·예비 신혼부부도 임대보증금 무이자 지원… 장기안심주택 7천호 모집",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "신혼부부"
-      ],
-      "region": "서울",
-      "published_at": "",
-      "deadline": "",
-      "open_state": "확인필요",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [
-        "안심주택",
-        "신혼"
-      ],
-      "url": "https://www.seoul.go.kr/news/news_report.do#view/471104",
-      "source": "서울주거포털",
-      "content_signature": "e18ee1180ceee6ac20e5f17093bab6d6bf5612c26b20930ff71f57834fbc56b8",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "application_start": "",
-      "schedule_source": "source_list",
-      "naver_detail": null
-    },
-    {
       "id": "SH:seq:314144",
       "agency": "SH",
       "agency_group": "SH",
@@ -1799,7 +1712,7 @@
       "deadline": "2026-09-02",
       "open_state": "마감",
       "event": "수정",
-      "change": "신규",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -1884,8 +1797,8 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-07",
       "open_state": "마감",
-      "event": "신규",
-      "change": "동일",
+      "event": "수정",
+      "change": "수정",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1894,7 +1807,7 @@
       ],
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
       "source": "서울시 청년안심주택",
-      "content_signature": "8514b460918d86ab733c195151f061dfba0f49eca47165a5f93ee7db7c73c636",
+      "content_signature": "bac97231d74ad486c5236b3043629c83ba36ff1bed0ce25c0c6df47aa17e64e9",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "notice_kind": "recruitment",
       "application_start": "2026-12-04",
@@ -1916,11 +1829,11 @@
       "schedule_type": "single",
       "deadline_precision": "minute",
       "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 04.(금) 10:00 ~ 12. 07. (월) 10:00",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 04. (금) 10:00 ~ 12. 07. (월) 10:00",
       "schedule_evidence": {
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
         "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 04.(금) 10:00 ~ 12. 07. (월) 10:00"
+        "excerpt": "청약신청 : ‘26. 12. 04. (금) 10:00 ~ 12. 07. (월) 10:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -2033,6 +1946,118 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6920&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 07. (월) 00:00 ~ 23:00"
+      },
+      "source_id": "SOCO",
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6922",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 성북구",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-08",
+      "open_state": "마감",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "마감",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "a2d9c31b62f4da8965badc23ce2436960601b3549d65b2b200b6ee46ff94261f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-07",
+      "application_start_at": "2026-12-07T00:00:00+09:00",
+      "deadline_at": "2026-12-08T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-07",
+          "end": "2026-12-08",
+          "start_at": "2026-12-07T00:00:00+09:00",
+          "end_at": "2026-12-08T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 07. (월) 00:00 ~ 12. 08. (화) 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 07. (월) 00:00 ~ 12. 08. (화) 23:00"
+      },
+      "source_id": "SOCO",
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6924",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 건대입구역 더포디엄830 추가모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 광진구",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-08",
+      "open_state": "마감",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "마감",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "fbd10b9d18f33a6b7675dfb2afb39e736f9768494e9994e1f9b8fbf2fbc8bf56",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-07",
+      "application_start_at": "2026-12-07T00:00:00+09:00",
+      "deadline_at": "2026-12-08T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-07",
+          "end": "2026-12-08",
+          "start_at": "2026-12-07T00:00:00+09:00",
+          "end_at": "2026-12-08T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -2499,7 +2524,7 @@
       "deadline": "2026-12-01",
       "open_state": "마감",
       "event": "수정",
-      "change": "신규",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3170,7 +3195,7 @@
       "deadline": "2026-12-04",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [],
@@ -3889,7 +3914,7 @@
       "deadline": "2026-10-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -3928,7 +3953,7 @@
       "deadline": "2026-10-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -3951,6 +3976,43 @@
       "naver_detail": null
     },
     {
+      "id": "SH:seq:314431",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "2026년 가양동 육아 협동조합주택(이음채) 잔여세대 입주자 모집공고(2026. 6. 23.) 예비 3차 당첨자 발표",
+      "housing_types": [
+        "기타임대"
+      ],
+      "audiences": [],
+      "region": "서울",
+      "published_at": "2026-12-08",
+      "deadline": "",
+      "open_state": "신청대상아님",
+      "event": "결과",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": true,
+      "keywords": [
+        "가양",
+        "협동조합"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314431",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "099484b0d18f192bf22e83e9248bd126de58350c9b6d1250f185274c9e1a8a5f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "result",
+      "application_start": "",
+      "schedule_type": "not_applicable",
+      "deadline_precision": "unknown",
+      "schedule_source": "not_applicable",
+      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
       "id": "SH:seq:314511",
       "agency": "SH",
       "agency_group": "SH",
@@ -3964,7 +4026,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "수정",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
