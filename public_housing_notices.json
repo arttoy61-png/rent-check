@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T03:21:23",
+  "generated_at": "2026-12-09T14:44:43",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,7 +23,7 @@
       ],
       "fresh_count": 9,
       "carried_count": 14,
-      "failure_streak": 218
+      "failure_streak": 219
     },
     "SH": {
       "count": 20,
@@ -32,7 +32,7 @@
     "SEOUL": {
       "count": 51,
       "errors": [],
-      "excluded_noise": 15
+      "excluded_noise": 18
     },
     "SOCO": {
       "count": 46,
@@ -47,20 +47,20 @@
     "TOTAL": {
       "count": 80,
       "duplicates_removed": 3,
-      "excluded_non_housing": 3,
+      "excluded_non_housing": 2,
       "excluded_outside_seoul": 0,
-      "published_count": 88
+      "published_count": 89
     }
   },
   "summary": {
-    "total": 88,
+    "total": 89,
     "gangseo": 4,
-    "new": 2,
-    "updated": 1,
-    "open_or_check": 41,
+    "new": 1,
+    "updated": 0,
+    "open_or_check": 42,
     "by_housing_type": {
       "안심주택": 50,
-      "기타임대": 3,
+      "기타임대": 4,
       "장기전세": 4,
       "매입임대": 10,
       "기숙사": 3,
@@ -77,7 +77,7 @@
     },
     "by_agency": {
       "SEOUL": 46,
-      "SH": 20,
+      "SH": 21,
       "LH": 22
     }
   },
@@ -398,7 +398,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314237",
         "kind": "official_notice_body",
         "excerpt": "신청기간: 2026. 12. 7 ~ 2026. 12. 18",
-        "verified_at": "2026-12-09T03:20:56"
+        "verified_at": "2026-12-09T14:44:16"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -419,7 +419,7 @@
       "deadline": "2026-12-20",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "접수예정",
       "is_gangseo": false,
       "keywords": [
@@ -493,7 +493,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-09T03:21:02"
+        "verified_at": "2026-12-09T14:44:22"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -707,6 +707,40 @@
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:314619",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW [토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "housing_types": [
+        "기타임대"
+      ],
+      "audiences": [],
+      "region": "서울",
+      "published_at": "2026-12-09",
+      "deadline": "",
+      "open_state": "확인필요",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314619",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "582aa120487b081884b9a6e0eaeb361bdece4a970f055ad935dff430b8222a66",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "recruitment",
+      "application_start": "",
+      "schedule_type": "unknown",
+      "deadline_precision": "unknown",
+      "schedule_source": "unknown",
+      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
       "naver_detail": null
     },
     {
@@ -1797,8 +1831,8 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-07",
       "open_state": "마감",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3989,7 +4023,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": true,
       "keywords": [
