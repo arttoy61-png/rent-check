@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T20:34:47.122244+09:00",
-  "day": "2026-12-11",
+  "checked_at": "2026-12-12T08:23:08.381077+09:00",
+  "day": "2026-12-12",
   "state": "healthy",
   "collection": {
     "state": "healthy",
@@ -9,7 +9,7 @@
     "expected": 144,
     "succeeded": 144,
     "failed": 0,
-    "run_id": 48761599532
+    "run_id": 48897028912
   },
   "retry": {
     "day": "2026-11-29",
@@ -18,5 +18,5 @@
     "status": "requested"
   },
   "dry_run": false,
-  "allow_retry": true
+  "allow_retry": false
 }
