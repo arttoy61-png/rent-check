@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T08:27:02",
+  "generated_at": "2026-12-12T23:48:01",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,7 +23,7 @@
       ],
       "fresh_count": 9,
       "carried_count": 14,
-      "failure_streak": 223
+      "failure_streak": 224
     },
     "SH": {
       "count": 16,
@@ -32,7 +32,7 @@
     "SEOUL": {
       "count": 56,
       "errors": [],
-      "excluded_noise": 14
+      "excluded_noise": 15
     },
     "SOCO": {
       "count": 51,
@@ -55,7 +55,7 @@
   "summary": {
     "total": 91,
     "gangseo": 3,
-    "new": 2,
+    "new": 0,
     "updated": 0,
     "open_or_check": 39,
     "by_housing_type": {
@@ -174,7 +174,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314237",
         "kind": "official_notice_body",
         "excerpt": "신청기간: 2026. 12. 7 ~ 2026. 12. 18",
-        "verified_at": "2026-12-12T08:26:40"
+        "verified_at": "2026-12-12T23:47:32"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -549,7 +549,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-12T08:26:45"
+        "verified_at": "2026-12-12T23:47:38"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -4153,7 +4153,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -4192,7 +4192,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
