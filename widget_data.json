@@ -1,7 +1,7 @@
 {
   "region": "화곡동",
-  "generated_at": "2026-12-12T19:35:24.282202",
-  "total_deals": 21312,
+  "generated_at": "2026-12-13T07:02:35.260543",
+  "total_deals": 21314,
   "deals": [
     {
       "building_name": "화곡갤럭시오피스텔",
@@ -5644,6 +5644,18 @@
       "is_jeonse": false
     },
     {
+      "building_name": "예성그린캐슬1차",
+      "type": "빌라",
+      "area_m2": 48.02,
+      "pyung": 14.5,
+      "deposit": 13800,
+      "monthly_rent": 0,
+      "deal_period": "2026.11.30",
+      "floor": "2",
+      "build_year": "2003",
+      "is_jeonse": true
+    },
+    {
       "building_name": "라인파크",
       "type": "빌라",
       "area_m2": 27.6,
@@ -5773,6 +5785,18 @@
       "deal_period": "2026.11.27",
       "floor": "1",
       "build_year": "1999",
+      "is_jeonse": false
+    },
+    {
+      "building_name": "엔에스월드타워",
+      "type": "빌라",
+      "area_m2": 42.82,
+      "pyung": 13.0,
+      "deposit": 30000,
+      "monthly_rent": 6,
+      "deal_period": "2026.11.27",
+      "floor": "4",
+      "build_year": "2024",
       "is_jeonse": false
     },
     {
@@ -387753,6 +387777,18 @@
         "is_jeonse": false
       },
       {
+        "building_name": "예성그린캐슬1차",
+        "type": "빌라",
+        "area_m2": 48.02,
+        "pyung": 14.5,
+        "deposit": 13800,
+        "monthly_rent": 0,
+        "deal_period": "2026.11.30",
+        "floor": "2",
+        "build_year": "2003",
+        "is_jeonse": true
+      },
+      {
         "building_name": "공작맨션",
         "type": "빌라",
         "area_m2": 38.98,
@@ -387762,6 +387798,18 @@
         "deal_period": "2026.11.27",
         "floor": "-1",
         "build_year": "2000",
+        "is_jeonse": false
+      },
+      {
+        "building_name": "엔에스월드타워",
+        "type": "빌라",
+        "area_m2": 42.82,
+        "pyung": 13.0,
+        "deposit": 30000,
+        "monthly_rent": 6,
+        "deal_period": "2026.11.27",
+        "floor": "4",
+        "build_year": "2024",
         "is_jeonse": false
       },
       {
