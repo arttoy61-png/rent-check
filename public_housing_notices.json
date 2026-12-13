@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T23:48:01",
+  "generated_at": "2026-12-13T13:14:25",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,10 +23,10 @@
       ],
       "fresh_count": 9,
       "carried_count": 14,
-      "failure_streak": 224
+      "failure_streak": 225
     },
     "SH": {
-      "count": 16,
+      "count": 20,
       "errors": []
     },
     "SEOUL": {
@@ -45,22 +45,22 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 80,
+      "count": 84,
       "duplicates_removed": 4,
-      "excluded_non_housing": 0,
+      "excluded_non_housing": 2,
       "excluded_outside_seoul": 0,
-      "published_count": 91
+      "published_count": 93
     }
   },
   "summary": {
-    "total": 91,
-    "gangseo": 3,
-    "new": 0,
+    "total": 93,
+    "gangseo": 5,
+    "new": 2,
     "updated": 0,
-    "open_or_check": 39,
+    "open_or_check": 40,
     "by_housing_type": {
       "안심주택": 56,
-      "기타임대": 4,
+      "기타임대": 6,
       "장기전세": 4,
       "매입임대": 7,
       "기숙사": 2,
@@ -77,7 +77,7 @@
     },
     "by_agency": {
       "SEOUL": 51,
-      "SH": 18,
+      "SH": 20,
       "LH": 22
     }
   },
@@ -174,7 +174,49 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314237",
         "kind": "official_notice_body",
         "excerpt": "신청기간: 2026. 12. 7 ~ 2026. 12. 18",
-        "verified_at": "2026-12-12T23:47:32"
+        "verified_at": "2026-12-13T13:14:00"
+      },
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:314746",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "(유니버설하우징협동조합) 토지임대부 사회주택 유니버설하우징협동조합 화곡 입주자 모집공고",
+      "housing_types": [
+        "기타임대"
+      ],
+      "audiences": [],
+      "region": "서울",
+      "published_at": "2026-12-10",
+      "deadline": "2026-12-21",
+      "open_state": "접수예정",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": true,
+      "keywords": [
+        "화곡",
+        "협동조합"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314746",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "8db8fc59308b1f95e83944a7ad7328090f040f2700603dac4ca451b35a10025c",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-14",
+      "schedule_type": "single",
+      "deadline_precision": "date",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 상세본문 신청기간 기준입니다. 정확한 접수시각과 대상은 공고문을 확인하세요.",
+      "application_windows": [],
+      "schedule_evidence": {
+        "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314746",
+        "kind": "official_notice_body",
+        "excerpt": "접수기간 : 2026.12.14.(월) ~ 2026.12.21.(월) 까지 ※ 계약자가 없는 경우, 모집 완료 시까지 접수 진행 ▷ 모 집 세 대 : 304호 (총 1호) ▷ 대상자 발표 : 12월 22일(월) 계약대상자 / 예비대상자 개별 안내 ※ 제출하신 서류 검토 결과, 서류 미비 또는 내부 심사 결과 부적격자로 판명될 경우 별도의 개별 연락 없이 대상자에서 제외될 수 있습니다. ▷ 서류 양식 다운로드 및 공고 내용 ▶ 공고문 웹페이지 바로가기 클릭 ▷ ",
+        "verified_at": "2026-12-13T13:13:55"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -549,7 +591,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-12T23:47:38"
+        "verified_at": "2026-12-13T13:14:06"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -4132,6 +4174,43 @@
       "deadline_precision": "date",
       "schedule_source": "verified_regression",
       "schedule_note": "공식 공고 검증 일정입니다. 접수시각과 대상은 공고문을 확인하세요.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:314431",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "2026년 가양동 육아 협동조합주택(이음채) 잔여세대 입주자 모집공고(2026. 6. 23.) 예비 3차 당첨자 발표",
+      "housing_types": [
+        "기타임대"
+      ],
+      "audiences": [],
+      "region": "서울",
+      "published_at": "2026-12-08",
+      "deadline": "",
+      "open_state": "신청대상아님",
+      "event": "결과",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": true,
+      "keywords": [
+        "가양",
+        "협동조합"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314431",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "099484b0d18f192bf22e83e9248bd126de58350c9b6d1250f185274c9e1a8a5f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "result",
+      "application_start": "",
+      "schedule_type": "not_applicable",
+      "deadline_precision": "unknown",
+      "schedule_source": "not_applicable",
+      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
       "application_windows": [],
       "schedule_evidence": {},
       "sh_schedule_version": 1,
