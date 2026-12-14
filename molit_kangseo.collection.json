@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "status": "success",
-  "attempted_at": "2026-12-13T21:26:11+00:00",
+  "status": "partial",
+  "attempted_at": "2026-12-14T09:11:41+00:00",
   "last_success_at": "2026-12-13T21:26:11+00:00",
   "snapshot_sha256": "6114a283841cfd4c42cdfd64a46bb32d9307a78108e010e46e29a7c271f621f7",
-  "snapshot_changed": true,
+  "snapshot_changed": false,
   "expected_partitions": 144,
-  "succeeded_partitions": 144,
+  "succeeded_partitions": 139,
   "cache_policy": "recent_two_months_live; older_months_may_use_cache"
 }
