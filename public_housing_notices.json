@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T06:32:45",
+  "generated_at": "2026-12-14T23:02:02",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -23,16 +23,16 @@
       ],
       "fresh_count": 9,
       "carried_count": 14,
-      "failure_streak": 227
+      "failure_streak": 228
     },
     "SH": {
-      "count": 20,
+      "count": 19,
       "errors": []
     },
     "SEOUL": {
       "count": 56,
       "errors": [],
-      "excluded_noise": 15
+      "excluded_noise": 17
     },
     "SOCO": {
       "count": 51,
@@ -45,9 +45,9 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 84,
+      "count": 83,
       "duplicates_removed": 4,
-      "excluded_non_housing": 2,
+      "excluded_non_housing": 1,
       "excluded_outside_seoul": 0,
       "published_count": 93
     }
@@ -55,30 +55,30 @@
   "summary": {
     "total": 93,
     "gangseo": 5,
-    "new": 0,
-    "updated": 0,
-    "open_or_check": 40,
+    "new": 3,
+    "updated": 5,
+    "open_or_check": 38,
     "by_housing_type": {
       "안심주택": 56,
-      "장기전세": 4,
       "매입임대": 7,
-      "기숙사": 2,
-      "행복주택": 16,
-      "기타임대": 6,
+      "기숙사": 3,
+      "행복주택": 15,
+      "기타임대": 7,
       "영구임대": 4,
+      "장기전세": 3,
       "고령자복지주택": 2,
       "신혼희망타운": 2
     },
     "by_audience": {
       "청년": 57,
-      "신혼부부": 5,
+      "신혼부부": 6,
       "신생아": 3,
       "고령자": 2
     },
     "by_agency": {
       "SEOUL": 51,
-      "SH": 20,
-      "LH": 22
+      "LH": 22,
+      "SH": 20
     }
   },
   "items": [
@@ -134,6 +134,62 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6933&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 14. (월) 00:00 ~ 12. 16. (수) 23:00"
+      },
+      "source_id": "SOCO",
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6935",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 태릉입구역 와이엔타워 추가모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 노원구",
+      "published_at": "2026-12-10",
+      "deadline": "2026-12-15",
+      "open_state": "마감임박",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "마감임박",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "db7b9a5698c162b08c94572d3599fe4215951a31d8c1bcf10d7888834676259f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-14",
+      "application_start_at": "2026-12-14T09:00:00+09:00",
+      "deadline_at": "2026-12-15T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-14",
+          "end": "2026-12-15",
+          "start_at": "2026-12-14T09:00:00+09:00",
+          "end_at": "2026-12-15T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 14. (월) ~ 12. 15. (화) 09:00 ~ 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 14. (월) ~ 12. 15. (화) 09:00 ~ 23:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -195,42 +251,59 @@
       "naver_detail": null
     },
     {
-      "id": "SH:seq:314317",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "제5차 장기전세주택2(2025.07.28.공고) 예비 5차 입주대상자 발표",
+      "id": "SOCOS:boardId:6932",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 대흥역 리마크빌 마포 추가모집공고",
       "housing_types": [
-        "장기전세"
+        "안심주택"
       ],
-      "audiences": [],
-      "region": "서울",
-      "published_at": "2026-12-03",
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 마포구",
+      "published_at": "2026-12-10",
       "deadline": "2026-12-16",
       "open_state": "마감임박",
       "event": "신규",
       "change": "동일",
-      "status_text": "",
+      "status_text": "마감임박",
       "is_gangseo": false,
-      "keywords": [],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "043c866b7aea4f57c7f213b0df4c4543174f4ab1472e5cff7ca15881c9b90559",
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "8aab1ee16b4ff4a198ae242dfd232a45baec5f6eba21a9412c28a3afbca631b6",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
       "notice_kind": "recruitment",
       "application_start": "2026-12-14",
+      "application_start_at": "2026-12-14T10:00:00+09:00",
+      "deadline_at": "2026-12-16T18:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-14",
+          "end": "2026-12-16",
+          "start_at": "2026-12-14T10:00:00+09:00",
+          "end_at": "2026-12-16T18:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
       "schedule_type": "single",
-      "deadline_precision": "date",
+      "deadline_precision": "minute",
       "schedule_source": "official_detail_html",
-      "schedule_note": "공식 상세본문 신청기간 기준입니다. 정확한 접수시각과 대상은 공고문을 확인하세요.",
-      "application_windows": [],
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 14. (월) 10:00 ~ 12. 16. (수) 18:00",
       "schedule_evidence": {
-        "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314317",
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
         "kind": "official_notice_body",
-        "excerpt": "신청기간 : 2026.12.14.( 월 ) ~ 2026.12.16.( 수 )",
-        "verified_at": "2026-12-14T06:32:26"
+        "excerpt": "청약신청 : ‘26. 12. 14. (월) 10:00 ~ 12. 16. (수) 18:00"
       },
-      "sh_schedule_version": 1,
+      "source_id": "SOCO",
       "naver_detail": null
     },
     {
@@ -248,9 +321,9 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-16",
       "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "공고중",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
         "청년",
@@ -258,7 +331,7 @@
       ],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source": "LH청약플러스 실제 공고표",
-      "content_signature": "9201f07fdcc72a35f61dd94d9f7f1f61076c38eb998268c95624774f0de3cfa4",
+      "content_signature": "055f597c9ad3793f648fc92a9caca5063dcff8fa4452b46af6695dd1cb24e683",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
@@ -280,9 +353,9 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-16",
       "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "공고중",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
         "매입임대",
@@ -290,7 +363,7 @@
       ],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source": "LH청약플러스 실제 공고표",
-      "content_signature": "a8227cee9acb1b0f6524c3bccf68b725c2a0f890e8055a099cc72b83587608f0",
+      "content_signature": "646286987aacb7b117feff2a8cb1c586e82b43cd7c0ff9205f19ca2253cc045e",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
@@ -312,9 +385,9 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-16",
       "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "공고중",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
         "매입임대",
@@ -322,7 +395,7 @@
       ],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source": "LH청약플러스 실제 공고표",
-      "content_signature": "dacffa0e664fb9cafc8b9c5850f3145763f9dfde9e80eddf0206e74cd354b57c",
+      "content_signature": "124f31057ca58e5322c00835eb1b836e4b97ee257f2d90923e9c6dd6cfdc892b",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
@@ -344,9 +417,9 @@
       "published_at": "2026-12-03",
       "deadline": "2026-12-16",
       "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "공고중",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
         "청년",
@@ -354,66 +427,10 @@
       ],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source": "LH청약플러스 실제 공고표",
-      "content_signature": "decb87f720ad4de257531130513a665f81b2bec7999c95be303e5167ee6b1782",
+      "content_signature": "28d2d3f62762931f8e78406d5fe9cd6c39c37304d9b93e987b9916399d1fafaf",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
-      "naver_detail": null
-    },
-    {
-      "id": "SOCOS:boardId:6917",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 총신대입구(이수)역 브릭스 방배 최초모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 서초구",
-      "published_at": "2026-12-01",
-      "deadline": "2026-12-14",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "마감임박",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6917&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "30b16f83f509a638cac4d9a61a31fca1413957591e07c834d9f7b1ca4eafb469",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-12-11",
-      "application_start_at": "2026-12-11T00:00:00+09:00",
-      "deadline_at": "2026-12-14T23:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-11",
-          "end": "2026-12-14",
-          "start_at": "2026-12-11T00:00:00+09:00",
-          "end_at": "2026-12-14T23:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 11. (금) 00:00 ~ 12. 14. (월) 23:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6917&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 11. (금) 00:00 ~ 12. 14. (월) 23:00"
-      },
-      "source_id": "SOCO",
       "naver_detail": null
     },
     {
@@ -429,16 +446,16 @@
       "published_at": "2026-11-30",
       "deadline": "2026-12-15",
       "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "공고중",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
         "행복주택"
       ],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source": "LH청약플러스 실제 공고표",
-      "content_signature": "4aa5840581e278229a901c682a67fe00f2f570f24c643dc931f94137b15b3c6b",
+      "content_signature": "5411b4388f399d68d8f31a7ae098bfe3513ffa51850d493ac8a4e5dcadda23d2",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "application_start": "2026-12-14",
       "schedule_source": "official_detail_html",
@@ -481,7 +498,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314746",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.14.(월) ~ 2026.12.21.(월) 까지 ※ 계약자가 없는 경우, 모집 완료 시까지 접수 진행 ▷ 모 집 세 대 : 304호 (총 1호) ▷ 대상자 발표 : 12월 22일(월) 계약대상자 / 예비대상자 개별 안내 ※ 제출하신 서류 검토 결과, 서류 미비 또는 내부 심사 결과 부적격자로 판명될 경우 별도의 개별 연락 없이 대상자에서 제외될 수 있습니다. ▷ 서류 양식 다운로드 및 공고 내용 ▶ 공고문 웹페이지 바로가기 클릭 ▷ ",
-        "verified_at": "2026-12-14T06:32:13"
+        "verified_at": "2026-12-14T23:01:38"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -522,65 +539,52 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314237",
         "kind": "official_notice_body",
         "excerpt": "신청기간: 2026. 12. 7 ~ 2026. 12. 18",
-        "verified_at": "2026-12-14T06:32:18"
+        "verified_at": "2026-12-14T23:01:43"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
     },
     {
-      "id": "SOCOS:boardId:6935",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 태릉입구역 와이엔타워 추가모집공고",
+      "id": "SH:seq:314821",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW 동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
       "housing_types": [
-        "안심주택"
+        "기타임대"
       ],
       "audiences": [
-        "청년"
+        "신혼부부"
       ],
-      "region": "서울 노원구",
-      "published_at": "2026-12-10",
-      "deadline": "2026-12-15",
+      "region": "서울",
+      "published_at": "2026-12-14",
+      "deadline": "2027-01-04",
       "open_state": "접수예정",
       "event": "신규",
-      "change": "동일",
-      "status_text": "접수예정",
+      "change": "신규",
+      "status_text": "",
       "is_gangseo": false,
       "keywords": [
-        "청년",
-        "안심주택"
+        "신혼"
       ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "db7b9a5698c162b08c94572d3599fe4215951a31d8c1bcf10d7888834676259f",
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "6d95a98226b78192e5b5095649957e13645d6bf5335e00ff4b7e57dba3137ce2",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
       "notice_kind": "recruitment",
-      "application_start": "2026-12-14",
-      "application_start_at": "2026-12-14T09:00:00+09:00",
-      "deadline_at": "2026-12-15T23:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-14",
-          "end": "2026-12-15",
-          "start_at": "2026-12-14T09:00:00+09:00",
-          "end_at": "2026-12-15T23:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
+      "application_start": "2026-12-21",
       "schedule_type": "single",
-      "deadline_precision": "minute",
+      "deadline_precision": "date",
       "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 14. (월) ~ 12. 15. (화) 09:00 ~ 23:00",
+      "schedule_note": "공식 상세본문 신청기간 기준입니다. 정확한 접수시각과 대상은 공고문을 확인하세요.",
+      "application_windows": [],
       "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
+        "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 14. (월) ~ 12. 15. (화) 09:00 ~ 23:00"
+        "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
+        "verified_at": "2026-12-14T23:01:34"
       },
-      "source_id": "SOCO",
+      "sh_schedule_version": 1,
       "naver_detail": null
     },
     {
@@ -635,62 +639,6 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6931&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 16. (수) 00:00 ~ 12. 17. (목) 23:00"
-      },
-      "source_id": "SOCO",
-      "naver_detail": null
-    },
-    {
-      "id": "SOCOS:boardId:6932",
-      "agency": "서울시 청년안심주택",
-      "agency_group": "SEOUL",
-      "title": "[민간임대] 대흥역 리마크빌 마포 추가모집공고",
-      "housing_types": [
-        "안심주택"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울 마포구",
-      "published_at": "2026-12-10",
-      "deadline": "2026-12-16",
-      "open_state": "접수예정",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수예정",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "안심주택"
-      ],
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
-      "source": "서울시 청년안심주택",
-      "content_signature": "8aab1ee16b4ff4a198ae242dfd232a45baec5f6eba21a9412c28a3afbca631b6",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "notice_kind": "recruitment",
-      "application_start": "2026-12-14",
-      "application_start_at": "2026-12-14T10:00:00+09:00",
-      "deadline_at": "2026-12-16T18:00:00+09:00",
-      "application_windows": [
-        {
-          "label": "청약신청",
-          "start": "2026-12-14",
-          "end": "2026-12-16",
-          "start_at": "2026-12-14T10:00:00+09:00",
-          "end_at": "2026-12-16T18:00:00+09:00",
-          "precision": "minute",
-          "conditional": false,
-          "restricted": false,
-          "condition": ""
-        }
-      ],
-      "schedule_type": "single",
-      "deadline_precision": "minute",
-      "schedule_source": "official_detail_html",
-      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 14. (월) 10:00 ~ 12. 16. (수) 18:00",
-      "schedule_evidence": {
-        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
-        "kind": "official_notice_body",
-        "excerpt": "청약신청 : ‘26. 12. 14. (월) 10:00 ~ 12. 16. (수) 18:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -752,6 +700,46 @@
       "naver_detail": null
     },
     {
+      "id": "SH:seq:314674",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW [청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울",
+      "published_at": "2026-12-14",
+      "deadline": "",
+      "open_state": "확인필요",
+      "event": "신규",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "매입임대",
+        "협동조합"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314674",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "f4f136ab9a952da884ba91a9962f69a9d5a276b35f9237d4b3e0227cecc7c557",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "recruitment",
+      "application_start": "",
+      "schedule_type": "unknown",
+      "deadline_precision": "unknown",
+      "schedule_source": "unknown",
+      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
       "id": "SH:seq:314619",
       "agency": "SH",
       "agency_group": "SH",
@@ -772,81 +760,6 @@
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314619",
       "source": "SH 공식 주택임대 게시판",
       "content_signature": "9027cc3497121001c7d012ca9a47d3bf5661b8282408daf1b06f1196b244a99e",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
-      "notice_kind": "recruitment",
-      "application_start": "",
-      "schedule_type": "unknown",
-      "deadline_precision": "unknown",
-      "schedule_source": "unknown",
-      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
-      "application_windows": [],
-      "schedule_evidence": {},
-      "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SH:seq:314420",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "행복주택 계약결과 알림",
-      "housing_types": [
-        "행복주택"
-      ],
-      "audiences": [],
-      "region": "서울",
-      "published_at": "2026-12-04",
-      "deadline": "",
-      "open_state": "확인필요",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [
-        "행복주택"
-      ],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314420",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "dcc467106233ce86355c1bc1adf851b0f3b4cc479bea22ff5418165a836aa642",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
-      "notice_kind": "recruitment",
-      "application_start": "",
-      "schedule_type": "unknown",
-      "deadline_precision": "unknown",
-      "schedule_source": "unknown",
-      "schedule_note": "신청기간은 공식 공고문 확인이 필요합니다.",
-      "application_windows": [],
-      "schedule_evidence": {},
-      "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SH:seq:314336",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)",
-      "housing_types": [
-        "매입임대"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울",
-      "published_at": "2026-12-04",
-      "deadline": "",
-      "open_state": "확인필요",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "매입임대"
-      ],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314336",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "0db881a92c2729f9679193b7afa98626b07ced5d5e6c29170175d4d61858cc01",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "recruitment",
@@ -2245,6 +2158,62 @@
         "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
         "kind": "official_notice_body",
         "excerpt": "청약신청 : ‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00"
+      },
+      "source_id": "SOCO",
+      "naver_detail": null
+    },
+    {
+      "id": "SOCOS:boardId:6917",
+      "agency": "서울시 청년안심주택",
+      "agency_group": "SEOUL",
+      "title": "[민간임대] 총신대입구(이수)역 브릭스 방배 최초모집공고",
+      "housing_types": [
+        "안심주택"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울 서초구",
+      "published_at": "2026-12-01",
+      "deadline": "2026-12-14",
+      "open_state": "마감",
+      "event": "신규",
+      "change": "동일",
+      "status_text": "마감",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "안심주택"
+      ],
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6917&menuNo=400008",
+      "source": "서울시 청년안심주택",
+      "content_signature": "30b16f83f509a638cac4d9a61a31fca1413957591e07c834d9f7b1ca4eafb469",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "notice_kind": "recruitment",
+      "application_start": "2026-12-11",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "deadline_at": "2026-12-14T23:00:00+09:00",
+      "application_windows": [
+        {
+          "label": "청약신청",
+          "start": "2026-12-11",
+          "end": "2026-12-14",
+          "start_at": "2026-12-11T00:00:00+09:00",
+          "end_at": "2026-12-14T23:00:00+09:00",
+          "precision": "minute",
+          "conditional": false,
+          "restricted": false,
+          "condition": ""
+        }
+      ],
+      "schedule_type": "single",
+      "deadline_precision": "minute",
+      "schedule_source": "official_detail_html",
+      "schedule_note": "공식 본문: 청약신청 : ‘26. 12. 11. (금) 00:00 ~ 12. 14. (월) 23:00",
+      "schedule_evidence": {
+        "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6917&menuNo=400008",
+        "kind": "official_notice_body",
+        "excerpt": "청약신청 : ‘26. 12. 11. (금) 00:00 ~ 12. 14. (월) 23:00"
       },
       "source_id": "SOCO",
       "naver_detail": null
@@ -4203,6 +4172,42 @@
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314431",
       "source": "SH 공식 주택임대 게시판",
       "content_signature": "099484b0d18f192bf22e83e9248bd126de58350c9b6d1250f185274c9e1a8a5f",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "result",
+      "application_start": "",
+      "schedule_type": "not_applicable",
+      "deadline_precision": "unknown",
+      "schedule_source": "not_applicable",
+      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:314901",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "NEW 2026년 2차 희망하우징(공공기숙사) 입주자 모집공고(2026. 9. 17.) 당첨자 발표 및 후속 일정 연기 안내",
+      "housing_types": [
+        "기숙사"
+      ],
+      "audiences": [],
+      "region": "서울",
+      "published_at": "2026-12-14",
+      "deadline": "",
+      "open_state": "신청대상아님",
+      "event": "결과",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [
+        "기숙사"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314901",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "60f8f2ddc1ee47ead64ea66028c59275f2fb7db9831d9cb4b0168b9ac56e187f",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
