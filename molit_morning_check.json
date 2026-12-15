@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T00:00:27.259085+09:00",
+  "checked_at": "2026-12-16T01:01:43.434117+09:00",
   "day": "2026-12-16",
-  "state": "needs_retry",
+  "state": "retry_reserved",
   "collection": {
     "state": "unverified"
   },
   "retry": {
-    "day": "2026-12-14",
-    "requested_at": "2026-12-14T18:59:38.274546+09:00",
-    "checker_run_id": "49260040274",
-    "status": "requested"
+    "day": "2026-12-16",
+    "requested_at": "2026-12-16T01:01:43.434117+09:00",
+    "checker_run_id": "49583646907",
+    "status": "claimed"
   },
   "dry_run": false,
-  "allow_retry": false
+  "allow_retry": true
 }
