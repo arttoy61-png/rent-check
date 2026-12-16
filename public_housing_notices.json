@@ -1,28 +1,32 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T09:59:38",
+  "generated_at": "2026-12-16T15:01:38",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
     "LH": {
-      "count": 16,
-      "errors": [],
-      "official_count": 16,
-      "api_count": 16,
+      "count": 9,
+      "errors": [
+        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
+      ],
+      "official_count": 9,
+      "api_count": 0,
       "html_count": 9,
       "mirror_count": 0,
-      "api_status": "ok",
+      "api_status": "failed",
       "html_status": "ok",
       "failure_streak_scope": "LH combined source errors",
       "mirror_latest_published_at": "",
       "mirror_stale": false,
       "official_latest_published_at": "2026-12-07",
       "warnings": [],
-      "status": "정상",
-      "diagnostic_errors": [],
-      "fresh_count": 16,
-      "carried_count": 0,
-      "failure_streak": 0
+      "status": "부분수집",
+      "diagnostic_errors": [
+        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
+      ],
+      "fresh_count": 9,
+      "carried_count": 6,
+      "failure_streak": 1
     },
     "SH": {
       "count": 19,
@@ -31,7 +35,7 @@
     "SEOUL": {
       "count": 56,
       "errors": [],
-      "excluded_noise": 19
+      "excluded_noise": 16
     },
     "SOCO": {
       "count": 51,
@@ -44,8 +48,8 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 89,
-      "duplicates_removed": 5,
+      "count": 82,
+      "duplicates_removed": 4,
       "excluded_non_housing": 1,
       "excluded_outside_seoul": 0,
       "published_count": 85
@@ -54,8 +58,8 @@
   "summary": {
     "total": 85,
     "gangseo": 6,
-    "new": 6,
-    "updated": 2,
+    "new": 0,
+    "updated": 0,
     "open_or_check": 22,
     "by_housing_type": {
       "안심주택": 57,
@@ -413,7 +417,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314746",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.14.(월) ~ 2026.12.21.(월) 까지 ※ 계약자가 없는 경우, 모집 완료 시까지 접수 진행 ▷ 모 집 세 대 : 304호 (총 1호) ▷ 대상자 발표 : 12월 22일(월) 계약대상자 / 예비대상자 개별 안내 ※ 제출하신 서류 검토 결과, 서류 미비 또는 내부 심사 결과 부적격자로 판명될 경우 별도의 개별 연락 없이 대상자에서 제외될 수 있습니다. ▷ 서류 양식 다운로드 및 공고 내용 ▶ 공고문 웹페이지 바로가기 클릭 ▷ ",
-        "verified_at": "2026-12-16T09:59:17"
+        "verified_at": "2026-12-16T15:01:17"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -512,7 +516,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
-        "verified_at": "2026-12-16T09:59:13"
+        "verified_at": "2026-12-16T15:01:13"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -532,8 +536,8 @@
       "published_at": "2026-12-15",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -571,8 +575,8 @@
       "published_at": "2026-12-15",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1087,7 +1091,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -1117,7 +1121,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "수정",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -3823,7 +3827,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3855,7 +3859,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3887,7 +3891,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3918,7 +3922,7 @@
       "deadline": "2026-10-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "신규",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
