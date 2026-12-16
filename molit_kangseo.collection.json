@@ -1,19 +1,11 @@
 {
   "schema_version": 1,
   "status": "partial",
-<<<<<<< Updated upstream
   "attempted_at": "2026-12-15T16:13:28+00:00",
-=======
-  "attempted_at": "2026-12-16T01:16:09+00:00",
->>>>>>> Stashed changes
   "last_success_at": "2026-12-15T14:59:32+00:00",
   "snapshot_sha256": "749956b0551c47027d3322900c20ee14137c301f48376f54262a1e41397e14b1",
   "snapshot_changed": false,
   "expected_partitions": 144,
-<<<<<<< Updated upstream
   "succeeded_partitions": 139,
-=======
-  "succeeded_partitions": 135,
->>>>>>> Stashed changes
   "cache_policy": "recent_two_months_live; older_months_may_use_cache"
 }
