@@ -1,55 +1,55 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:01:38",
+  "generated_at": "2026-12-17T02:15:01",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
     "LH": {
-      "count": 9,
-      "errors": [
-        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
-      ],
-      "official_count": 9,
-      "api_count": 0,
+      "count": 16,
+      "errors": [],
+      "official_count": 16,
+      "api_count": 16,
       "html_count": 9,
       "mirror_count": 0,
-      "api_status": "failed",
+      "api_status": "ok",
       "html_status": "ok",
       "failure_streak_scope": "LH combined source errors",
       "mirror_latest_published_at": "",
       "mirror_stale": false,
       "official_latest_published_at": "2026-12-07",
       "warnings": [],
-      "status": "부분수집",
-      "diagnostic_errors": [
-        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
-      ],
-      "fresh_count": 9,
-      "carried_count": 6,
-      "failure_streak": 1
+      "status": "정상",
+      "diagnostic_errors": [],
+      "fresh_count": 16,
+      "carried_count": 0,
+      "failure_streak": 0
     },
     "SH": {
       "count": 19,
       "errors": []
     },
     "SEOUL": {
-      "count": 56,
-      "errors": [],
-      "excluded_noise": 16
+      "count": 5,
+      "errors": [
+        "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json :: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+      ],
+      "excluded_noise": 19
     },
     "SOCO": {
-      "count": 51,
-      "errors": [],
-      "pages": 7,
-      "status": "정상",
-      "latest_published_at": "2026-12-10",
+      "count": 0,
+      "errors": [
+        "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+      ],
+      "pages": 0,
+      "status": "수집실패",
+      "latest_published_at": "",
       "lookback_start": "2026-11-01",
       "unknown_schedule_count": 0,
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 82,
-      "duplicates_removed": 4,
+      "count": 38,
+      "duplicates_removed": 5,
       "excluded_non_housing": 1,
       "excluded_outside_seoul": 0,
       "published_count": 85
@@ -57,31 +57,30 @@
   },
   "summary": {
     "total": 85,
-    "gangseo": 6,
-    "new": 0,
-    "updated": 0,
-    "open_or_check": 22,
+    "gangseo": 5,
+    "new": 2,
+    "updated": 4,
+    "open_or_check": 18,
     "by_housing_type": {
       "안심주택": 57,
-      "매입임대": 12,
-      "기숙사": 3,
-      "기타임대": 6,
+      "기타임대": 5,
+      "매입임대": 13,
       "영구임대": 2,
+      "기숙사": 3,
       "통합공공임대": 2,
       "공공임대": 3,
-      "행복주택": 3,
-      "든든전세": 1,
-      "장기전세": 1
+      "행복주택": 4,
+      "든든전세": 1
     },
     "by_audience": {
-      "청년": 61,
+      "청년": 62,
       "신혼부부": 5,
       "신생아": 4
     },
     "by_agency": {
       "SEOUL": 51,
-      "LH": 14,
-      "SH": 20
+      "SH": 20,
+      "LH": 14
     }
   },
   "items": [
@@ -101,7 +100,7 @@
       "deadline": "2026-12-16",
       "open_state": "마감임박",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감임박",
       "is_gangseo": false,
       "keywords": [
@@ -157,7 +156,7 @@
       "deadline": "2026-12-17",
       "open_state": "마감임박",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감임박",
       "is_gangseo": false,
       "keywords": [
@@ -213,7 +212,7 @@
       "deadline": "2026-12-16",
       "open_state": "마감임박",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감임박",
       "is_gangseo": false,
       "keywords": [
@@ -254,133 +253,6 @@
       "naver_detail": null
     },
     {
-      "id": "LH:panId:2015122300021160",
-      "agency": "LH",
-      "agency_group": "LH",
-      "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
-      "housing_types": [
-        "매입임대"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울특별시",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-16",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수중",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "매입임대"
-      ],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "source": "LH청약플러스 실제 공고표",
-      "content_signature": "055f597c9ad3793f648fc92a9caca5063dcff8fa4452b46af6695dd1cb24e683",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "application_start": "2026-12-14",
-      "schedule_source": "official_detail_html",
-      "naver_detail": null
-    },
-    {
-      "id": "LH:panId:2015122300021157",
-      "agency": "LH",
-      "agency_group": "LH",
-      "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
-      "housing_types": [
-        "매입임대"
-      ],
-      "audiences": [
-        "신혼부부",
-        "신생아"
-      ],
-      "region": "서울특별시",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-16",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수중",
-      "is_gangseo": false,
-      "keywords": [
-        "매입임대",
-        "신혼"
-      ],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "source": "LH청약플러스 실제 공고표",
-      "content_signature": "646286987aacb7b117feff2a8cb1c586e82b43cd7c0ff9205f19ca2253cc045e",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "application_start": "2026-12-14",
-      "schedule_source": "official_detail_html",
-      "naver_detail": null
-    },
-    {
-      "id": "LH:panId:2015122300021156",
-      "agency": "LH",
-      "agency_group": "LH",
-      "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
-      "housing_types": [
-        "매입임대"
-      ],
-      "audiences": [
-        "신혼부부",
-        "신생아"
-      ],
-      "region": "서울특별시",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-16",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수중",
-      "is_gangseo": false,
-      "keywords": [
-        "매입임대",
-        "신혼"
-      ],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "source": "LH청약플러스 실제 공고표",
-      "content_signature": "124f31057ca58e5322c00835eb1b836e4b97ee257f2d90923e9c6dd6cfdc892b",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "application_start": "2026-12-14",
-      "schedule_source": "official_detail_html",
-      "naver_detail": null
-    },
-    {
-      "id": "LH:panId:2015122300021163",
-      "agency": "LH",
-      "agency_group": "LH",
-      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-      "housing_types": [
-        "매입임대",
-        "기숙사"
-      ],
-      "audiences": [
-        "청년"
-      ],
-      "region": "서울특별시",
-      "published_at": "2026-12-03",
-      "deadline": "2026-12-16",
-      "open_state": "마감임박",
-      "event": "신규",
-      "change": "동일",
-      "status_text": "접수중",
-      "is_gangseo": false,
-      "keywords": [
-        "청년",
-        "기숙사"
-      ],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "source": "LH청약플러스 실제 공고표",
-      "content_signature": "28d2d3f62762931f8e78406d5fe9cd6c39c37304d9b93e987b9916399d1fafaf",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "application_start": "2026-12-14",
-      "schedule_source": "official_detail_html",
-      "naver_detail": null
-    },
-    {
       "id": "SH:seq:314746",
       "agency": "SH",
       "agency_group": "SH",
@@ -417,7 +289,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314746",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.14.(월) ~ 2026.12.21.(월) 까지 ※ 계약자가 없는 경우, 모집 완료 시까지 접수 진행 ▷ 모 집 세 대 : 304호 (총 1호) ▷ 대상자 발표 : 12월 22일(월) 계약대상자 / 예비대상자 개별 안내 ※ 제출하신 서류 검토 결과, 서류 미비 또는 내부 심사 결과 부적격자로 판명될 경우 별도의 개별 연락 없이 대상자에서 제외될 수 있습니다. ▷ 서류 양식 다운로드 및 공고 내용 ▶ 공고문 웹페이지 바로가기 클릭 ▷ ",
-        "verified_at": "2026-12-16T15:01:17"
+        "verified_at": "2026-12-17T02:14:35"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -438,7 +310,7 @@
       "deadline": "2026-12-20",
       "open_state": "접수중",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수중",
       "is_gangseo": false,
       "keywords": [
@@ -516,7 +388,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
-        "verified_at": "2026-12-16T15:01:13"
+        "verified_at": "2026-12-17T02:14:29"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -971,7 +843,7 @@
       "deadline": "2026-11-19",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1032,7 +904,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1091,7 +963,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -1121,7 +993,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "수정",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -1152,7 +1024,7 @@
       "deadline": "2026-12-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1208,7 +1080,7 @@
       "deadline": "2026-12-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1277,6 +1149,133 @@
       "naver_detail": null
     },
     {
+      "id": "LH:panId:2015122300021160",
+      "agency": "LH",
+      "agency_group": "LH",
+      "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울특별시",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "open_state": "마감",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수마감",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "매입임대"
+      ],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "source": "LH청약플러스 실제 공고표",
+      "content_signature": "343fc6424d7a629e1d30bb439898619ff32f079ab584f8e03d1b8b5a99eb523a",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "application_start": "2026-12-14",
+      "schedule_source": "official_detail_html",
+      "naver_detail": null
+    },
+    {
+      "id": "LH:panId:2015122300021157",
+      "agency": "LH",
+      "agency_group": "LH",
+      "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "신혼부부",
+        "신생아"
+      ],
+      "region": "서울특별시",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "open_state": "마감",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수마감",
+      "is_gangseo": false,
+      "keywords": [
+        "매입임대",
+        "신혼"
+      ],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "source": "LH청약플러스 실제 공고표",
+      "content_signature": "88c788d37eea0c3682d377aed8ffe9da617312a02829f41fb1b50e11ea0c01eb",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "application_start": "2026-12-14",
+      "schedule_source": "official_detail_html",
+      "naver_detail": null
+    },
+    {
+      "id": "LH:panId:2015122300021156",
+      "agency": "LH",
+      "agency_group": "LH",
+      "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "신혼부부",
+        "신생아"
+      ],
+      "region": "서울특별시",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "open_state": "마감",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수마감",
+      "is_gangseo": false,
+      "keywords": [
+        "매입임대",
+        "신혼"
+      ],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "source": "LH청약플러스 실제 공고표",
+      "content_signature": "9b51389943d44b4445e86766d3c0269c2b60b55e39ec8662fd6c1d52d6a395d5",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "application_start": "2026-12-14",
+      "schedule_source": "official_detail_html",
+      "naver_detail": null
+    },
+    {
+      "id": "LH:panId:2015122300021163",
+      "agency": "LH",
+      "agency_group": "LH",
+      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "housing_types": [
+        "매입임대",
+        "기숙사"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울특별시",
+      "published_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "open_state": "마감",
+      "event": "수정",
+      "change": "수정",
+      "status_text": "접수마감",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "기숙사"
+      ],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "source": "LH청약플러스 실제 공고표",
+      "content_signature": "7fd3bdaff32d3a1b2b907fc8ba3aa2d156bf5bbf7b122d5f467489a33e22ab9e",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "application_start": "2026-12-14",
+      "schedule_source": "official_detail_html",
+      "naver_detail": null
+    },
+    {
       "id": "SOCOS:boardId:6926",
       "agency": "서울시 청년안심주택",
       "agency_group": "SEOUL",
@@ -1292,7 +1291,7 @@
       "deadline": "2026-12-07",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1348,7 +1347,7 @@
       "deadline": "2026-12-07",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1404,7 +1403,7 @@
       "deadline": "2026-12-07",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1460,7 +1459,7 @@
       "deadline": "2026-12-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1516,7 +1515,7 @@
       "deadline": "2026-12-07",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1572,7 +1571,7 @@
       "deadline": "2026-12-08",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1628,7 +1627,7 @@
       "deadline": "2026-12-09",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1684,7 +1683,7 @@
       "deadline": "2026-12-09",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1740,7 +1739,7 @@
       "deadline": "2026-12-09",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1796,7 +1795,7 @@
       "deadline": "2026-12-08",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1852,7 +1851,7 @@
       "deadline": "2026-12-14",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1936,7 +1935,7 @@
       "deadline": "2026-11-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -1992,7 +1991,7 @@
       "deadline": "2026-12-01",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2048,7 +2047,7 @@
       "deadline": "2026-11-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2104,7 +2103,7 @@
       "deadline": "2026-11-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2160,7 +2159,7 @@
       "deadline": "2026-11-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2216,7 +2215,7 @@
       "deadline": "2026-11-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2272,7 +2271,7 @@
       "deadline": "2026-12-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2328,7 +2327,7 @@
       "deadline": "2026-12-02",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2384,7 +2383,7 @@
       "deadline": "2026-12-07",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2468,7 +2467,7 @@
       "deadline": "2026-11-24",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2527,7 +2526,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2583,7 +2582,7 @@
       "deadline": "2026-11-25",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2642,7 +2641,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2701,7 +2700,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2760,7 +2759,7 @@
       "deadline": "2026-11-25",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2819,7 +2818,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2875,7 +2874,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2934,7 +2933,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -2993,7 +2992,7 @@
       "deadline": "2026-11-24",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3052,7 +3051,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3137,7 +3136,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3196,7 +3195,7 @@
       "deadline": "2026-11-17",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3252,7 +3251,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3311,7 +3310,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3370,7 +3369,7 @@
       "deadline": "2026-11-17",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3429,7 +3428,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3485,7 +3484,7 @@
       "deadline": "2026-11-18",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3544,7 +3543,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3600,7 +3599,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3656,7 +3655,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3712,7 +3711,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3768,7 +3767,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3827,7 +3826,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3859,7 +3858,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3891,7 +3890,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3922,7 +3921,7 @@
       "deadline": "2026-10-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -3937,29 +3936,67 @@
       "naver_detail": null
     },
     {
-      "id": "SH:seq:314431",
+      "id": "SH:seq:314830",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "2026년 가양동 육아 협동조합주택(이음채) 잔여세대 입주자 모집공고(2026. 6. 23.) 예비 3차 당첨자 발표",
+      "title": "행복주택 예비당첨자 게시",
       "housing_types": [
-        "기타임대"
+        "행복주택"
       ],
       "audiences": [],
       "region": "서울",
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-16",
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "동일",
+      "change": "신규",
       "status_text": "",
-      "is_gangseo": true,
+      "is_gangseo": false,
       "keywords": [
-        "가양",
-        "협동조합"
+        "행복주택"
       ],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314431",
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314830",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "099484b0d18f192bf22e83e9248bd126de58350c9b6d1250f185274c9e1a8a5f",
+      "content_signature": "8ea0fcc72e102666db31fb927aeae2755878471e1848d6f371e79127ac49d566",
+      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
+      "published_source": "official_list_registration",
+      "notice_kind": "result",
+      "application_start": "",
+      "schedule_type": "not_applicable",
+      "deadline_precision": "unknown",
+      "schedule_source": "not_applicable",
+      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
+      "application_windows": [],
+      "schedule_evidence": {},
+      "sh_schedule_version": 1,
+      "naver_detail": null
+    },
+    {
+      "id": "SH:seq:315050",
+      "agency": "SH",
+      "agency_group": "SH",
+      "title": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급(2026. 11. 30.) 인터넷 청약 신청 경쟁률 공지",
+      "housing_types": [
+        "매입임대"
+      ],
+      "audiences": [
+        "청년"
+      ],
+      "region": "서울",
+      "published_at": "2026-12-16",
+      "deadline": "",
+      "open_state": "신청대상아님",
+      "event": "결과",
+      "change": "신규",
+      "status_text": "",
+      "is_gangseo": false,
+      "keywords": [
+        "청년",
+        "매입임대"
+      ],
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315050",
+      "source": "SH 공식 주택임대 게시판",
+      "content_signature": "171d3b08fe85f563472faeaaf5dd5735f82222597e7701ce4549c4e101e9df7a",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
@@ -4108,42 +4145,6 @@
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314598",
       "source": "SH 공식 주택임대 게시판",
       "content_signature": "6f2e07ba91fb2174c48ce7d454aef755192a8ba6a29ed21a777b0f017b12ac93",
-      "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
-      "published_source": "official_list_registration",
-      "notice_kind": "result",
-      "application_start": "",
-      "schedule_type": "not_applicable",
-      "deadline_precision": "unknown",
-      "schedule_source": "not_applicable",
-      "schedule_note": "신규 신청공고가 아닌 결과·입주 안내입니다.",
-      "application_windows": [],
-      "schedule_evidence": {},
-      "sh_schedule_version": 1,
-      "naver_detail": null
-    },
-    {
-      "id": "SH:seq:314511",
-      "agency": "SH",
-      "agency_group": "SH",
-      "title": "2026년 일반주택형 미리내집(공공한옥) 잔여세대 입주자 모집공고(2026. 8. 24.) 예비 1차 당첨자 발표",
-      "housing_types": [
-        "장기전세"
-      ],
-      "audiences": [],
-      "region": "서울",
-      "published_at": "2026-12-07",
-      "deadline": "",
-      "open_state": "신청대상아님",
-      "event": "결과",
-      "change": "동일",
-      "status_text": "",
-      "is_gangseo": false,
-      "keywords": [
-        "미리내집"
-      ],
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314511",
-      "source": "SH 공식 주택임대 게시판",
-      "content_signature": "1e53d9bcd8e4916a386f609d72b7db823ee9d0310e1da5e41e773f6b34f6ec12",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
