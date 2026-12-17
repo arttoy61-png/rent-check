@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_at": "2026-12-17T11:26:24.737788+09:00",
   "day": "2026-12-17",
-  "state": "retry_reserved",
+  "state": "retry_requested",
   "collection": {
     "state": "failed",
     "reason": "Workflow did not complete successfully",
@@ -12,7 +12,7 @@
     "day": "2026-12-17",
     "requested_at": "2026-12-17T11:26:24.737788+09:00",
     "checker_run_id": "49959177291",
-    "status": "claimed"
+    "status": "requested"
   },
   "dry_run": false,
   "allow_retry": true
