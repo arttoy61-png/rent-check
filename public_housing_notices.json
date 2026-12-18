@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T18:35:30",
+  "generated_at": "2026-12-19T02:47:42",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -29,22 +29,26 @@
       "errors": []
     },
     "SEOUL": {
-      "count": 66,
-      "errors": [],
+      "count": 55,
+      "errors": [
+        "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json :: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ],
       "excluded_noise": 15
     },
     "SOCO": {
-      "count": 61,
-      "errors": [],
-      "pages": 8,
-      "status": "정상",
+      "count": 50,
+      "errors": [
+        "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ],
+      "pages": 5,
+      "status": "부분수집",
       "latest_published_at": "2026-12-17",
       "lookback_start": "2026-11-01",
       "unknown_schedule_count": 0,
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 108,
+      "count": 97,
       "duplicates_removed": 5,
       "excluded_non_housing": 3,
       "excluded_outside_seoul": 0,
@@ -54,8 +58,8 @@
   "summary": {
     "total": 101,
     "gangseo": 4,
-    "new": 6,
-    "updated": 0,
+    "new": 0,
+    "updated": 6,
     "open_or_check": 29,
     "by_housing_type": {
       "안심주택": 67,
@@ -254,7 +258,7 @@
       "id": "SH:seq:315111",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 제7차 장기전세주택2(2026.4.24.공고) 예비 2차 입주대상자 발표",
+      "title": "제7차 장기전세주택2(2026.4.24.공고) 예비 2차 입주대상자 발표",
       "housing_types": [
         "장기전세"
       ],
@@ -263,14 +267,14 @@
       "published_at": "2026-12-18",
       "deadline": "2026-12-23",
       "open_state": "접수예정",
-      "event": "신규",
-      "change": "신규",
+      "event": "수정",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "da728b1d0592de6a5731b7dac934bd5be9e0f986b8a1dc69bb337f665be2f127",
+      "content_signature": "4f0e7a373f468512f3f3535f8bb1d495f6424e34671e31ada001b7a03c3e60cb",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "recruitment",
@@ -284,7 +288,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-18T18:34:50"
+        "verified_at": "2026-12-19T02:46:59"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -293,7 +297,7 @@
       "id": "SH:seq:315110",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 제6차 장기전세주택2(2025.11.28.공고) 예비 6차 입주대상자 발표",
+      "title": "제6차 장기전세주택2(2025.11.28.공고) 예비 6차 입주대상자 발표",
       "housing_types": [
         "장기전세"
       ],
@@ -302,14 +306,14 @@
       "published_at": "2026-12-18",
       "deadline": "2026-12-23",
       "open_state": "접수예정",
-      "event": "신규",
-      "change": "신규",
+      "event": "수정",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "d3075b975c0a49baee208751a31cdfe97464223275104eccd778da107c5d16e6",
+      "content_signature": "0a5f82d1e1db58f7c3a9e7e9aaf3e9219f15311bb50868346abfaa053e4e531a",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "recruitment",
@@ -323,7 +327,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-18T18:34:52"
+        "verified_at": "2026-12-19T02:47:02"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -814,7 +818,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
-        "verified_at": "2026-12-18T18:35:10"
+        "verified_at": "2026-12-19T02:47:19"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -823,7 +827,7 @@
       "id": "SH:seq:315133",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 2026-12차 재개발임대주택 철거민 특별공급",
+      "title": "2026-12차 재개발임대주택 철거민 특별공급",
       "housing_types": [
         "기타임대"
       ],
@@ -832,14 +836,14 @@
       "published_at": "2026-12-18",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "신규",
-      "change": "신규",
+      "event": "수정",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315133",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "8518bfd39a397241dcffffa99f507780320dd426afc8965a6dca30d6338ae461",
+      "content_signature": "6fa0bea584327327fb4ebbdca58fae9f1ea5a91499b08e616f0e1822a3d4a290",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "recruitment",
@@ -1371,7 +1375,7 @@
       "deadline": "2026-11-19",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1432,7 +1436,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -3832,7 +3836,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3891,7 +3895,7 @@
       "deadline": "2026-11-17",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3947,7 +3951,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4006,7 +4010,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4239,7 +4243,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4295,7 +4299,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4351,7 +4355,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4407,7 +4411,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4463,7 +4467,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4635,7 +4639,7 @@
       "id": "SH:seq:315159",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 자립준비청년 2026년 하반기 청년 매입임대주택 우선공급 (2026. 11. 30.) 인터넷 청약 최종 경쟁률 공지",
+      "title": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급 (2026. 11. 30.) 인터넷 청약 최종 경쟁률 공지",
       "housing_types": [
         "매입임대"
       ],
@@ -4647,7 +4651,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -4656,7 +4660,7 @@
       ],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315159",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "139e12af1a8abb6978474251dfc04440fcd5a20b96d36bbeec2807a77ea1c1f5",
+      "content_signature": "73a27430159dd4a8fe2f18f1b152f6b9ee6b3267978504db7784d1cf17220783",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
@@ -4674,7 +4678,7 @@
       "id": "SH:seq:315108",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 2026년 하반기 일반 매입임대주택(다가구, 원룸) 입주대기자 선정결과 발표",
+      "title": "2026년 하반기 일반 매입임대주택(다가구, 원룸) 입주대기자 선정결과 발표",
       "housing_types": [
         "매입임대"
       ],
@@ -4684,7 +4688,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -4692,7 +4696,7 @@
       ],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315108",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "86fd6ca7737b1e219b9973b5b7500e081ac638ea941064a415f4b469b901b834",
+      "content_signature": "f68286a7cf623f6dbc29cd37da6eb1995a0d3b05795cc6d74b5d009c69fb8c94",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
@@ -4710,7 +4714,7 @@
       "id": "SH:seq:315157",
       "agency": "SH",
       "agency_group": "SH",
-      "title": "NEW 2025년 3차 청년안심주택(2025. 12. 30. 공고) 예비6차 당첨자 발표",
+      "title": "2025년 3차 청년안심주택(2025. 12. 30. 공고) 예비6차 당첨자 발표",
       "housing_types": [
         "안심주택"
       ],
@@ -4722,7 +4726,7 @@
       "deadline": "",
       "open_state": "신청대상아님",
       "event": "결과",
-      "change": "신규",
+      "change": "수정",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -4731,7 +4735,7 @@
       ],
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315157",
       "source": "SH 공식 주택임대 게시판",
-      "content_signature": "aa3891e8ddbfa22ef34c49570214f94961a314c2b51d5bfa0b2bb9c226b4c79d",
+      "content_signature": "80bedefeeac3ecca2b215e43eb2e600b5dde5726539b4e05a1c0d4c10260c3c5",
       "classification_note": "주택유형·대상은 공고 제목/목록 문구 기반 탐색용 분류이며 공식 자격 판정이 아닙니다.",
       "published_source": "official_list_registration",
       "notice_kind": "result",
