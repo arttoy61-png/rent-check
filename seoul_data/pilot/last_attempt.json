@@ -1,0 +1,60 @@
+{
+  "generated_at_kst": "2026-12-19T17:28:14.164492+09:00",
+  "scope": "isolated_pilot_only",
+  "districts": {
+    "11470": "양천구",
+    "11560": "영등포구"
+  },
+  "months": [
+    "202612",
+    "202611"
+  ],
+  "expected_partitions": 24,
+  "attempted_partitions": 4,
+  "successful_partitions": 3,
+  "complete": false,
+  "stop_reason": "collection_error_stop_on_first_failure",
+  "api_calls": 4,
+  "max_api_calls": 48,
+  "elapsed_seconds": 17.91,
+  "rows": 681,
+  "partitions": [
+    {
+      "lawd_cd": "11470",
+      "gu": "양천구",
+      "deal_ym": "202612",
+      "deal_type": "오피스텔_전월세",
+      "status": "success",
+      "rows": 56,
+      "api_calls": 1
+    },
+    {
+      "lawd_cd": "11470",
+      "gu": "양천구",
+      "deal_ym": "202612",
+      "deal_type": "연립다세대_전월세",
+      "status": "success",
+      "rows": 167,
+      "api_calls": 1
+    },
+    {
+      "lawd_cd": "11470",
+      "gu": "양천구",
+      "deal_ym": "202612",
+      "deal_type": "아파트_전월세",
+      "status": "success",
+      "rows": 458,
+      "api_calls": 1
+    },
+    {
+      "lawd_cd": "11470",
+      "gu": "양천구",
+      "deal_ym": "202612",
+      "deal_type": "오피스텔_매매",
+      "status": "failed",
+      "rows": null,
+      "api_calls": 1,
+      "error_type": "RuntimeError"
+    }
+  ]
+}
