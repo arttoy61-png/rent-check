@@ -1,0 +1,13 @@
+{
+  "lawd_cd": "11470",
+  "gu": "양천구",
+  "deal_ym": "202612",
+  "deal_type": "오피스텔_매매",
+  "source_attempt_at_kst": "2026-12-19T17:28:14.164492+09:00",
+  "status": "failed",
+  "rows": null,
+  "reason": "timeout",
+  "api_calls": 1,
+  "elapsed_seconds": 9.3,
+  "generated_at_kst": "2026-12-19T17:30:09.034160+09:00"
+}
