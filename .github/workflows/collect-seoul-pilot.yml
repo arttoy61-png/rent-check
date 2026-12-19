@@ -1,0 +1,64 @@
+name: Seoul bounded data pilot
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "automation/collect_seoul_pilot.py"
+      - ".github/workflows/collect-seoul-pilot.yml"
+
+permissions:
+  contents: write
+
+# Share the production collection concurrency group to avoid competing for MOLIT quota.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Seoul
+
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install data dependencies
+        run: pip install pandas requests
+      - name: Collect bounded isolated pilot
+        id: collect
+        continue-on-error: true
+        working-directory: automation
+        env:
+          MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
+        run: python collect_seoul_pilot.py
+      - name: Verify and publish pilot report only
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r = json.loads(Path("seoul_data/pilot/last_attempt.json").read_text())
+          assert r["scope"] == "isolated_pilot_only"
+          assert r["api_calls"] <= r["max_api_calls"] == 48
+          assert r["expected_partitions"] == 24
+          if r["complete"]:
+              assert r["successful_partitions"] == 24
+              assert Path("seoul_data/pilot/last_good.csv").exists()
+          print("Pilot verified:", r["successful_partitions"], "/", r["expected_partitions"])
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- seoul_data/pilot/
+          if ! git diff --cached --quiet; then
+            git commit -m "data: bounded Seoul pilot result"
+            git pull --rebase
+            git push
+          fi
+      - name: Fail visibly if any partition missing
+        if: steps.collect.outcome != 'success'
+        run: exit 1
