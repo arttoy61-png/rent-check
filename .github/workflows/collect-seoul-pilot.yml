@@ -2,6 +2,12 @@ name: Seoul bounded data pilot
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "실행 모드"
+        type: choice
+        options: [pilot, diagnose]
+        default: pilot
   push:
     branches: [main]
     paths:
@@ -21,6 +27,7 @@ env:
 
 jobs:
   pilot:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -62,3 +69,97 @@ jobs:
       - name: Fail visibly if any partition missing
         if: steps.collect.outcome != 'success'
         run: exit 1
+
+  diagnose:
+    if: github.event_name == 'push' || inputs.mode == 'diagnose'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install pandas requests
+      - name: Diagnose only the last failed partition
+        working-directory: automation
+        env:
+          MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          import json, time, re
+          from collectors import molit_api as molit
+          from config import MOLIT_API_KEY
+          base = Path("../seoul_data/pilot")
+          report_file = base / "last_attempt.json"
+          if not report_file.exists():
+              print("No prior pilot report; no API calls.")
+              raise SystemExit(0)
+          prior = json.loads(report_file.read_text())
+          failed = next((p for p in prior["partitions"] if p["status"] == "failed"), None)
+          if not failed:
+              print("No failed partition; no API calls.")
+              raise SystemExit(0)
+          if not MOLIT_API_KEY:
+              raise RuntimeError("Missing MOLIT API key")
+          calls, start = 0, time.monotonic()
+          real_get = molit.requests.get
+          def safe_get(*a, **kw):
+              global calls
+              if calls >= 4 or time.monotonic() - start >= 45:
+                  raise RuntimeError("diagnostic_cap_reached")
+              calls += 1
+              return real_get(*a, **kw)
+          molit.requests.get = safe_get
+          result = {k: failed[k] for k in ("lawd_cd", "gu", "deal_ym", "deal_type")}
+          result["source_attempt_at_kst"] = prior["generated_at_kst"]
+          try:
+              df = molit.fetch_one_month(MOLIT_API_KEY, failed["lawd_cd"], failed["deal_ym"],
+                                        failed["deal_type"], use_cache=False, max_retries=1, timeout=8)
+              result.update(status="success", rows=len(df), reason="retry_succeeded")
+          except Exception as exc:
+              msg = str(exc)
+              code = re.search(r"API 에러 \[([0-9A-Za-z_-]{1,10})\]", msg)
+              http = re.search(r"\b(4\d\d|5\d\d) (?:Client|Server) Error", msg)
+              lower = msg.lower()
+              # Allow-list categories and structured codes only; never log the URL or key.
+              if code:
+                  reason = "upstream_result_code_" + code.group(1)
+              elif http:
+                  reason = "http_" + http.group(1)
+              elif "timeout" in lower or "timed out" in lower:
+                  reason = "timeout"
+              elif "pagination" in lower or "totalcount" in lower:
+                  reason = "pagination_integrity"
+              elif "xml" in lower:
+                  reason = "invalid_xml"
+              elif "missing api success code" in lower:
+                  reason = "missing_success_code"
+              elif "diagnostic_cap_reached" in lower:
+                  reason = "safety_cap"
+              elif "connection" in lower:
+                  reason = "connection_error"
+              else:
+                  reason = "unclassified_collection_error"
+              result.update(status="failed", rows=None, reason=reason)
+          finally:
+              molit.requests.get = real_get
+          result.update(api_calls=calls, elapsed_seconds=round(time.monotonic()-start,2),
+                        generated_at_kst=datetime.now(ZoneInfo("Asia/Seoul")).isoformat())
+          (base/"last_diagnostic.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print(json.dumps(result,ensure_ascii=False))
+          PY
+      - name: Save diagnostic evidence only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -f seoul_data/pilot/last_diagnostic.json ]; then
+            git add -- seoul_data/pilot/last_diagnostic.json
+            if ! git diff --cached --quiet; then
+              git commit -m "data: isolated Seoul failed-partition diagnostic"
+              git pull --rebase
+              git push
+            fi
+          fi
