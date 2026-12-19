@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T10:18:09.078887+09:00",
+  "checked_at": "2026-12-19T21:10:26.149784+09:00",
   "day": "2026-12-19",
-  "state": "retry_requested",
+  "state": "retry_exhausted",
   "collection": {
     "state": "failed",
     "reason": "Workflow did not complete successfully",
-    "run_id": 50412275753
+    "run_id": 50484327063
   },
   "retry": {
     "day": "2026-12-19",
@@ -15,5 +15,5 @@
     "status": "requested"
   },
   "dry_run": false,
-  "allow_retry": true
+  "allow_retry": false
 }
