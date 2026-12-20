@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T02:23:52",
+  "generated_at": "2026-12-21T06:39:36",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -29,18 +29,18 @@
       "errors": []
     },
     "SEOUL": {
-      "count": 65,
+      "count": 66,
       "errors": [
         "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json :: <urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
       "excluded_noise": 19
     },
     "SOCO": {
-      "count": 60,
+      "count": 61,
       "errors": [
         "<urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
-      "pages": 6,
+      "pages": 7,
       "status": "부분수집",
       "latest_published_at": "2026-12-17",
       "lookback_start": "2026-11-01",
@@ -48,7 +48,7 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 107,
+      "count": 108,
       "duplicates_removed": 5,
       "excluded_non_housing": 3,
       "excluded_outside_seoul": 0,
@@ -120,7 +120,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-21T02:23:12"
+        "verified_at": "2026-12-21T06:38:55"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -159,7 +159,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-21T02:23:14"
+        "verified_at": "2026-12-21T06:38:57"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -426,7 +426,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
-        "verified_at": "2026-12-21T02:23:31"
+        "verified_at": "2026-12-21T06:39:16"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -4467,7 +4467,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
