@@ -1,46 +1,50 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T06:20:05",
+  "generated_at": "2026-12-20T09:00:16",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
     "LH": {
-      "count": 15,
-      "errors": [],
-      "official_count": 15,
-      "api_count": 15,
+      "count": 9,
+      "errors": [
+        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
+      ],
+      "official_count": 9,
+      "api_count": 0,
       "html_count": 9,
       "mirror_count": 0,
-      "api_status": "ok",
+      "api_status": "failed",
       "html_status": "ok",
       "failure_streak_scope": "LH combined source errors",
       "mirror_latest_published_at": "",
       "mirror_stale": false,
       "official_latest_published_at": "2026-12-07",
       "warnings": [],
-      "status": "정상",
-      "diagnostic_errors": [],
-      "fresh_count": 15,
-      "carried_count": 0,
-      "failure_streak": 0
+      "status": "부분수집",
+      "diagnostic_errors": [
+        "LH OpenAPI: 06/1:LH API timeout; 13/1:LH API timeout; 39/1:LH API timeout"
+      ],
+      "fresh_count": 9,
+      "carried_count": 6,
+      "failure_streak": 1
     },
     "SH": {
       "count": 28,
       "errors": []
     },
     "SEOUL": {
-      "count": 45,
+      "count": 65,
       "errors": [
         "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json :: <urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
       "excluded_noise": 19
     },
     "SOCO": {
-      "count": 40,
+      "count": 60,
       "errors": [
         "<urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
-      "pages": 4,
+      "pages": 6,
       "status": "부분수집",
       "latest_published_at": "2026-12-17",
       "lookback_start": "2026-11-01",
@@ -48,7 +52,7 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 87,
+      "count": 101,
       "duplicates_removed": 5,
       "excluded_non_housing": 3,
       "excluded_outside_seoul": 0,
@@ -288,7 +292,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-20T06:19:26"
+        "verified_at": "2026-12-20T08:59:35"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -327,7 +331,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-20T06:19:29"
+        "verified_at": "2026-12-20T08:59:37"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -818,7 +822,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
         "kind": "official_notice_body",
         "excerpt": "접수기간 : 2026.12.21.(월) ~ 2027.01.04.(월)",
-        "verified_at": "2026-12-20T06:19:45"
+        "verified_at": "2026-12-20T08:59:53"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -1375,7 +1379,7 @@
       "deadline": "2026-11-19",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1436,7 +1440,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1495,7 +1499,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -1525,7 +1529,7 @@
       "deadline": "2026-10-01",
       "open_state": "마감",
       "event": "수정",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": true,
       "keywords": [
@@ -3167,7 +3171,7 @@
       "deadline": "2026-11-24",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3226,7 +3230,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3341,7 +3345,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3459,7 +3463,7 @@
       "deadline": "2026-11-25",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3574,7 +3578,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3692,7 +3696,7 @@
       "deadline": "2026-11-24",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3751,7 +3755,7 @@
       "deadline": "2026-11-23",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3836,7 +3840,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3895,7 +3899,7 @@
       "deadline": "2026-11-17",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -3951,7 +3955,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4010,7 +4014,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4069,7 +4073,7 @@
       "deadline": "2026-11-17",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4128,7 +4132,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4184,7 +4188,7 @@
       "deadline": "2026-11-18",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4243,7 +4247,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4299,7 +4303,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4355,7 +4359,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4411,7 +4415,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "수집오류-이전값유지",
+      "change": "동일",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4526,7 +4530,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -4558,7 +4562,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -4590,7 +4594,7 @@
       "deadline": "2026-09-30",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
@@ -4621,7 +4625,7 @@
       "deadline": "2026-10-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "접수마감",
       "is_gangseo": false,
       "keywords": [
