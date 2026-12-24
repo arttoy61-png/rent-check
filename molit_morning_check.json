@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T09:36:33.824919+09:00",
+  "checked_at": "2026-12-24T11:39:39.723846+09:00",
   "day": "2026-12-24",
-  "state": "needs_retry",
+  "state": "retry_reserved",
   "collection": {
     "state": "failed",
     "reason": "Workflow did not complete successfully",
     "run_id": 51471932378
   },
   "retry": {
-    "day": "2026-12-23",
-    "requested_at": "2026-12-23T11:21:47.956693+09:00",
-    "checker_run_id": "51227196220",
-    "status": "requested"
+    "day": "2026-12-24",
+    "requested_at": "2026-12-24T11:39:39.723846+09:00",
+    "checker_run_id": "51493351681",
+    "status": "claimed"
   },
   "dry_run": false,
-  "allow_retry": false
+  "allow_retry": true
 }
