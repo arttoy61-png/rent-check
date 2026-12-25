@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T03:48:02",
+  "generated_at": "2026-12-25T10:23:16",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -25,7 +25,7 @@
       "failure_streak": 0
     },
     "SH": {
-      "count": 24,
+      "count": 23,
       "errors": []
     },
     "SEOUL": {
@@ -48,9 +48,9 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 101,
+      "count": 100,
       "duplicates_removed": 7,
-      "excluded_non_housing": 3,
+      "excluded_non_housing": 2,
       "excluded_outside_seoul": 0,
       "published_count": 106
     }
@@ -58,8 +58,8 @@
   "summary": {
     "total": 106,
     "gangseo": 4,
-    "new": 1,
-    "updated": 1,
+    "new": 0,
+    "updated": 0,
     "open_or_check": 21,
     "by_housing_type": {
       "안심주택": 72,
@@ -608,8 +608,8 @@
       "published_at": "2026-12-24",
       "deadline": "",
       "open_state": "확인필요",
-      "event": "수정",
-      "change": "수정",
+      "event": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -891,7 +891,7 @@
       "deadline": "",
       "open_state": "확인필요",
       "event": "신규",
-      "change": "신규",
+      "change": "동일",
       "status_text": "",
       "is_gangseo": false,
       "keywords": [
@@ -1200,7 +1200,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-25T03:47:41"
+        "verified_at": "2026-12-25T10:22:56"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -1239,7 +1239,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-25T03:47:43"
+        "verified_at": "2026-12-25T10:22:59"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
