@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "partial",
-  "attempted_at": "2026-12-25T13:53:19+00:00",
+  "attempted_at": "2026-12-26T00:13:20+00:00",
   "last_success_at": "2026-12-23T02:26:45+00:00",
   "snapshot_sha256": "d5ae51d915dec702951202a72415e7b74616d6d87a599150c9228305934ad22c",
   "snapshot_changed": false,
