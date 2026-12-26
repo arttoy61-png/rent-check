@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T10:14:51",
+  "generated_at": "2026-12-26T18:59:42",
   "scope": "서울 공공주거·주거비 공고: LH 서울권·SH·서울주거포털",
   "classification_policy": "청년뿐 아니라 신혼부부·신생아·고령자·장애인·다자녀 등 대상과 매입/전세/국민/행복/영구/공공/장기전세 등 주택유형을 함께 분류합니다. 제목 기반 탐색용 태그이며 공식 자격 판정이 아닙니다.",
   "source_status": {
@@ -29,18 +29,18 @@
       "errors": []
     },
     "SEOUL": {
-      "count": 75,
+      "count": 66,
       "errors": [
         "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json :: <urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
       "excluded_noise": 15
     },
     "SOCO": {
-      "count": 69,
+      "count": 60,
       "errors": [
         "<urlopen error _ssl.c:1001: The handshake operation timed out>"
       ],
-      "pages": 7,
+      "pages": 6,
       "status": "부분수집",
       "latest_published_at": "2026-12-24",
       "lookback_start": "2026-11-01",
@@ -48,7 +48,7 @@
       "source_url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/bbsListJson.json"
     },
     "TOTAL": {
-      "count": 109,
+      "count": 100,
       "duplicates_removed": 7,
       "excluded_non_housing": 2,
       "excluded_outside_seoul": 0,
@@ -1001,7 +1001,7 @@
       "deadline": "2026-11-19",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1062,7 +1062,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": true,
       "keywords": [
@@ -1200,7 +1200,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315111",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-26T10:14:31"
+        "verified_at": "2026-12-26T18:59:20"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -1239,7 +1239,7 @@
         "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315110",
         "kind": "official_notice_body",
         "excerpt": "신청기간 : 2026.12.21.( 월 ) ~ 2026.12.23.( 수 )",
-        "verified_at": "2026-12-26T10:14:33"
+        "verified_at": "2026-12-26T18:59:23"
       },
       "sh_schedule_version": 1,
       "naver_detail": null
@@ -4156,7 +4156,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4271,7 +4271,7 @@
       "deadline": "2026-11-16",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4563,7 +4563,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4619,7 +4619,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4675,7 +4675,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4731,7 +4731,7 @@
       "deadline": "2026-11-10",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
@@ -4787,7 +4787,7 @@
       "deadline": "2026-11-15",
       "open_state": "마감",
       "event": "신규",
-      "change": "동일",
+      "change": "수집오류-이전값유지",
       "status_text": "마감",
       "is_gangseo": false,
       "keywords": [
