@@ -168,17 +168,25 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # 다른 자동화가 같은 시간에 main을 갱신했으면 먼저 최신 main 위로 이동한다.
-          # 충돌을 숨긴 채 detached HEAD에서 push를 시도하지 않는다.
-          git pull --rebase --autostash
-
-          git add molit_kangseo.collection.json widget_data.json hwagok_apt_data.json gangseo_apt_summary.json gangseo_apt_detail.json molit_kangseo.csv 2>/dev/null || true
+          files=(molit_kangseo.collection.json widget_data.json hwagok_apt_data.json gangseo_apt_summary.json gangseo_apt_detail.json molit_kangseo.csv)
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          for name in ('widget_data','hwagok_apt_data','gangseo_apt_summary','gangseo_apt_detail','molit_kangseo.collection'):
+              data = json.loads(Path(name+'.json').read_text(encoding='utf-8-sig'))
+          if hashlib.sha256(Path('molit_kangseo.csv').read_bytes()).hexdigest() != data['snapshot_sha256']:
+              raise SystemExit('CSV and evidence do not match')
+          PY
+          git add -- "${files[@]}"
+          if grep -nE '^(<<<<<<< |=======|>>>>>>> )' molit_kangseo.csv; then exit 1; fi
           if git diff --cached --quiet; then
             echo "변경 없음"
             exit 0
           fi
           git commit -m "auto: data ($(date +%F))"
-          git push
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
 
       - name: Report collect failure
         if: steps.collect.outcome != 'success'
