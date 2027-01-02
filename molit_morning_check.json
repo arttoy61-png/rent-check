@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02T00:04:58.908060+09:00",
+  "checked_at": "2027-01-02T10:23:17.786076+09:00",
   "day": "2027-01-02",
-  "state": "needs_retry",
+  "state": "running",
   "collection": {
     "state": "unverified"
   },
