@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+<<<<<<< Updated upstream
   "status": "partial",
   "attempted_at": "2027-01-02T01:22:35+00:00",
   "last_success_at": "2026-12-23T02:26:45+00:00",
@@ -8,4 +9,17 @@
   "expected_partitions": 144,
   "succeeded_partitions": 142,
   "cache_policy": "recent_two_months_live; older_months_may_use_cache"
+=======
+  "status": "success",
+  "attempted_at": "2027-01-02T01:24:04+00:00",
+  "last_success_at": "2027-01-02T01:24:04+00:00",
+  "snapshot_sha256": "fbf9bdb20f372b90422963ae1e081e569bd77a919ac1a812e6e79448256b9971",
+  "snapshot_changed": true,
+  "expected_partitions": 144,
+  "succeeded_partitions": 144,
+  "cache_policy": "recent_two_months_live; older_months_may_use_cache",
+  "failed_keys": [],
+  "unattempted_keys": [],
+  "failure_history": []
+>>>>>>> Stashed changes
 }
