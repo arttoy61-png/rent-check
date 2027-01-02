@@ -39,6 +39,8 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
       - name: Install deps
         run: pip install -r requirements.txt
 
@@ -108,31 +110,11 @@ jobs:
           PY
           }
 
-          rc=1
-          for attempt in 1 2 3; do
-            log="/tmp/molit-collect-${attempt}.log"
-            echo "===== 국토부 API 수집 ${attempt}/3 ====="
-            python collect_kangseo.py 2>&1 | tee "$log"
-            python_rc=${PIPESTATUS[0]}
-
-            if [ "$python_rc" -eq 0 ] && verify_collection "$log"; then
-              echo "국토부 API 전체 수집 성공 (${attempt}/3)"
-              exit 0
-            fi
-
-            echo "::warning::국토부 API 수집 ${attempt}/3 불완전 — 기존 CSV는 보존하고 재시도합니다."
-            rc=1
-            if [ "$attempt" -eq 1 ]; then
-              echo "60초 후 다시 시도합니다."
-              sleep 60
-            elif [ "$attempt" -eq 2 ]; then
-              echo "180초 후 마지막으로 다시 시도합니다."
-              sleep 180
-            fi
-          done
-
-          echo "::error::국토부 API 수집이 3회 모두 실패했습니다. 기존 CSV로 서비스는 유지하지만 최신 데이터 갱신은 실패 상태입니다."
-          exit "$rc"
+          log="/tmp/molit-collect.log"
+          python collect_kangseo.py 2>&1 | tee "$log"
+          python_rc=${PIPESTATUS[0]}
+          if [ "$python_rc" -ne 0 ]; then exit "$python_rc"; fi
+          verify_collection "$log"
 
       - name: Check CSV exists
         working-directory: automation
@@ -201,5 +183,5 @@ jobs:
       - name: Report collect failure
         if: steps.collect.outcome != 'success'
         run: |
-          echo "::error::MOLIT 수집 단계가 3회 재시도 후에도 실패했습니다. 국토부 API 상태를 확인하세요."
+          echo "::error::MOLIT 수집 단계가 완료되지 않았습니다. 국토부 API 상태를 확인하세요."
           exit 1

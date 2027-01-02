@@ -14,7 +14,7 @@
 - [2026.07 추가] 전월세 갱신 계약 필드 수집 (contract_type / use_rr_right / pre_deposit 등)
 - [2026.07 추가2] 매매 거래유형(dealing_gbn: 중개거래/직거래) · 해제여부(cdeal_type) 수집
 - [2026.08 안정화] GitHub Actions 30분 타임아웃 대응
-    · timeout 30초 → 8초 / 재시도 3회 → 2회 / 백오프 단축
+    · 강서구 일괄 수집은 실패한 월·거래유형만 재시도
     · 연속 실패 감지 시 조기 중단(circuit breaker) — 수집분은 보존
     · 전체 시간 예산(budget) 초과 시 중단하고 수집분 반환
 - [2026.08.19 수정] 월 1,000건 초과 데이터 페이지네이션 수집
@@ -99,7 +99,8 @@ def _request_page(
             return root
         except Exception as e:
             last_err = e
-            time.sleep(1)
+            if _ + 1 < max_retries:
+                time.sleep(1)
 
     raise RuntimeError(
         f"API 호출 실패 ({last_err}) — {deal_type} {lawd_cd} {deal_ym} "
@@ -262,6 +263,7 @@ def fetch_multi(
     verbose: bool = True,
     budget_sec: int = 1200,
     max_consecutive_fail: int = 12,
+    retry_failed_only: bool = False,
 ) -> pd.DataFrame:
     """여러 지역 × 여러 월 × 여러 거래유형 일괄 수집.
 
@@ -281,7 +283,7 @@ def fetch_multi(
             m = 12
             y -= 1
 
-    all_dfs = []
+    all_dfs = {}
     total = len(lawd_cd_list) * len(months) * len(deal_types)
     cnt = 0
     ok_cnt = 0
@@ -292,57 +294,54 @@ def fetch_multi(
     successful_keys = []
     failed_keys = []
 
-    for lawd in lawd_cd_list:
-        for ym in months:
-            for dt in deal_types:
-                if aborted:
-                    break
-
-                elapsed = time.time() - started
-                if elapsed > budget_sec:
-                    print(
-                        f"\n⏱  시간 예산 {budget_sec}초 초과 "
-                        f"({elapsed:.0f}초) — 남은 항목 건너뜀"
-                    )
-                    aborted = True
-                    break
-
-                cnt += 1
-                if verbose:
-                    print(f"[{cnt}/{total}] {dt} | LAWD={lawd} | {ym}")
-                try:
-                    one = fetch_one_month(
-                        api_key, lawd, ym, dt, use_cache=use_cache
-                    )
-                    ok_cnt += 1
-                    successful_keys.append((lawd, ym, dt))
-                    consecutive_fail = 0
-                    if len(one) > 0:
-                        all_dfs.append(one)
-                        if verbose:
-                            print(f"  ✓ {len(one)}건")
-                    elif verbose:
-                        print("  (데이터 없음)")
-                except Exception as e:
-                    fail_cnt += 1
-                    failed_keys.append((lawd, ym, dt))
-                    consecutive_fail += 1
-                    kind = "timeout" if "timeout" in str(e).lower() else "collection_error"
-                    print(f"  ✗ 실패({consecutive_fail}연속): {kind}")
-                    if consecutive_fail >= max_consecutive_fail:
-                        print(
-                            f"\n🚨 연속 {consecutive_fail}회 실패 — "
-                            "API 장애로 판단, 수집 중단"
-                        )
-                        print("   (수집된 분량은 그대로 저장합니다)")
-                        aborted = True
-                        break
-                time.sleep(0.3)
-            if aborted:
-                break
-        if aborted:
+    pending = [(lawd, ym, dt) for lawd in lawd_cd_list for ym in months for dt in deal_types]
+    ordered_keys = pending
+    history = []
+    unattempted = []
+    rounds = [(0, 15), (3, 25), (8, 35)] if retry_failed_only else [(0, 8)]
+    for attempt, (delay, timeout) in enumerate(rounds, 1):
+        if not pending or aborted:
             break
-
+        if delay:
+            print(f"실패한 {len(pending)}개 구간만 재시도 ({attempt}차)")
+            time.sleep(delay)
+        failed_keys = []
+        for index, key in enumerate(pending):
+            if time.time() - started >= budget_sec or consecutive_fail >= max_consecutive_fail:
+                aborted = True
+                if attempt == 1:
+                    unattempted = pending[index:]
+                else:
+                    failed_keys.extend(pending[index:])
+                break
+            lawd, ym, dt = key
+            if attempt == 1:
+                cnt += 1
+            cached = use_cache and ym not in months[:2] and (
+                CACHE_DIR / f"{CACHE_VERSION}_{dt}_{lawd}_{ym}.csv"
+            ).exists()
+            if verbose:
+                print(f"[{index+1}/{len(pending)}] {dt} | LAWD={lawd} | {ym}")
+            try:
+                options = dict(max_retries=1, timeout=timeout) if retry_failed_only else {}
+                one = fetch_one_month(api_key, lawd, ym, dt, use_cache=use_cache, **options)
+            except Exception as exc:
+                consecutive_fail += 1
+                failed_keys.append(key)
+                message = str(exc).lower()
+                kind = "timeout" if "timeout" in message or "timed out" in message else "collection_error"
+                history.append(dict(attempt=attempt, lawd=lawd, month=ym, deal_type=dt, reason=kind))
+                print(f"수집 실패 {attempt}차 {lawd} {ym} {dt} {kind}", flush=True)
+            else:
+                consecutive_fail = 0
+                successful_keys.append(key)
+                if not one.empty:
+                    all_dfs[key] = one
+            # Historical cache hits need no network pacing.
+            if not cached:
+                time.sleep(0.3)
+        pending = failed_keys
+    ok_cnt, fail_cnt = len(successful_keys), len(failed_keys)
     elapsed = time.time() - started
     complete = (not aborted) and fail_cnt == 0 and cnt == total
 
@@ -355,12 +354,14 @@ def fetch_multi(
         print("  ⚠ 중단됨 — 부분 데이터입니다")
 
     result = (
-        pd.concat(all_dfs, ignore_index=True)
+        pd.concat([all_dfs[k] for k in ordered_keys if k in all_dfs], ignore_index=True)
         if all_dfs
         else pd.DataFrame()
     )
     result.attrs["complete"] = complete
     result.attrs["successful_keys"] = successful_keys
+    result.attrs["failure_history"] = history
+    result.attrs["unattempted_keys"] = unattempted
     result.attrs["failed_keys"] = failed_keys
     result.attrs["requested_months"] = months
     result.attrs["requested_total"] = total

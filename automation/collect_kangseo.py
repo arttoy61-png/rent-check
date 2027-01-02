@@ -69,6 +69,7 @@ def _collect():
         deal_types=DEAL_TYPES,
         use_cache=USE_CACHE,
         verbose=True,
+        retry_failed_only=True,
     )
 
     # fetch_multi가 남긴 수집 상태를 정규화 전에 보존

@@ -31,6 +31,8 @@ def record(path, previous, before, metadata, accepted, now=None):
                  snapshot_sha256=after, snapshot_changed=before != after,
                  expected_partitions=expected, succeeded_partitions=succeeded,
                  cache_policy='recent_two_months_live; older_months_may_use_cache')
+    for field in ('failed_keys', 'unattempted_keys', 'failure_history'):
+        value[field] = metadata.get(field, [])
     target = path.with_suffix('.collection.json')
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix('.tmp')
