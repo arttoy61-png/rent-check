@@ -1,14 +1,43 @@
 {
   "schema_version": 1,
   "status": "success",
-  "attempted_at": "2027-01-02T01:24:04+00:00",
-  "last_success_at": "2027-01-02T01:24:04+00:00",
+  "attempted_at": "2027-01-02T01:27:05+00:00",
+  "last_success_at": "2027-01-02T01:27:05+00:00",
   "snapshot_sha256": "fbf9bdb20f372b90422963ae1e081e569bd77a919ac1a812e6e79448256b9971",
-  "snapshot_changed": true,
+  "snapshot_changed": false,
   "expected_partitions": 144,
   "succeeded_partitions": 144,
   "cache_policy": "recent_two_months_live; older_months_may_use_cache",
   "failed_keys": [],
   "unattempted_keys": [],
-  "failure_history": []
+  "failure_history": [
+    {
+      "attempt": 1,
+      "lawd": "11500",
+      "month": "202612",
+      "deal_type": "연립다세대_전월세",
+      "reason": "collection_error"
+    },
+    {
+      "attempt": 1,
+      "lawd": "11500",
+      "month": "202612",
+      "deal_type": "아파트_전월세",
+      "reason": "collection_error"
+    },
+    {
+      "attempt": 2,
+      "lawd": "11500",
+      "month": "202612",
+      "deal_type": "연립다세대_전월세",
+      "reason": "collection_error"
+    },
+    {
+      "attempt": 2,
+      "lawd": "11500",
+      "month": "202612",
+      "deal_type": "아파트_전월세",
+      "reason": "collection_error"
+    }
+  ]
 }
